@@ -1,0 +1,574 @@
+﻿Numero;Categoria;Data;Forma de Pagamento;Status; Valor Frete ; Frete Correto ; Valor dos Itens ; Valor Correto ;Desconto;Desconto Correto;Cliente - Nome;Idade;Sexo;Cliente - Login
+7754294;World Convergence;29/12/2024 23:15;LigaSegura;Enviado;2.561; -   ;15.999;159,99;0;0,44;Cliente 1;18;M;haunterdark
+7734903;Release Special Booster 2.0;24/12/2024 19:55;PIX;"Retirado no Balc&atilde;o"; -   ; -   ;160;1,6;5;0,21;Cliente 2;19;M;Crimberg
+7729700;World Convergence;23/12/2024 14:39;PIX;"Retirado no Balc&atilde;o"; -   ;37,22;1.720;17,2;52;0,75;Cliente 3;25;M;Crimberg
+7713633;Sinister Order;20/12/2024 12:15;Mercado Pago;Enviado;2.561; -   ;13.498;134,98;0;0;Cliente 4;33;M;Eduardofp
+7694259;Release Special Booster 2.5;17/12/2024 10:06;PIX;Enviado;1.730;65,56;2.397;23,97;72;0;Cliente 5;29;M;oketratrue
+7684997;Cyber Eden;15/12/2024 15:17;LigaSegura Integrada;Cancelado; -   ;19,35;15.999;159,99;0;2,93;Cliente 6;18;M;Mindyngoo
+7671747;Hackers' Slumber;13/12/2024 06:08;PIX;Cancelado; -   ;26,89;1.720;17,2;52;3,03;Cliente 7;18;F;Crimberg
+7670526;Cyber Eden;12/12/2024 21:14;PIX;Cancelado; -   ;13,92;80;0,8;2;0,43;Cliente 8;18;M;Wikipisces
+7661383;Release Special Booster 2.5;11/12/2024 14:08;LigaSegura;Enviado;1.730;25,12;22.000;220;0;0;Cliente 9;18;M;cesardka
+7658501;Release Special Booster 2.0;10/12/2024 22:11;PIX;Cancelado;1.258;10,95;15.999;159,99;48;0;Cliente 10;23;M;Gustavo769544
+7656108;Cyber Eden;10/12/2024 15:57;PIX;Enviado;1.258; -   ;17.955;179,55;539;0,94;Cliente 11;23;M;aborbaborba
+7653890;Release Special Booster 2.5;10/12/2024 09:23;LigaSegura Integrada;Enviado;2.241;14;23.895;238,95;0;32,14;Cliente 12;21;M;Lazaro610211
+7652835;Release Special Booster 2.5;09/12/2024 22:46;LigaSegura;Enviado;2.116;19,35;7.874;78,74;0;3,16;Cliente 13;25;M;solly
+7652115;World Convergence;09/12/2024 20:17;PIX;Enviado;3.309;14;9.754;97,54;293;0;Cliente 14;24;M;Guillermelima
+7651524;Hackers' Slumber;09/12/2024 18:15;LigaSegura;Enviado;1.258;17,55;11.476;114,76;0;0;Cliente 15;27;M;Dreh
+7651455;Sinister Order;09/12/2024 18:02;PIX;Enviado;1.481;14;19.500;195;585;0;Cliente 16;27;M;MyrmeleoLover
+7650514;Release Special Booster 2.5;09/12/2024 15:21;LigaSegura Integrada;Cancelado;3.309;26,89;8.298;82,98;0;0;Cliente 17;28;M;Vimax
+7648824;World Convergence;09/12/2024 10:04;LigaSegura;Enviado;1.730;14;3.596;35,96;0;1,15;Cliente 18;19;M;oketratrue
+7646172;Cyber Eden;08/12/2024 17:40;PIX;"Retirado no Balc&atilde;o"; -   ; -   ;4.398;43,98;132;0;Cliente 19;20;M;Crimberg
+7646014;World Convergence;08/12/2024 17:10;PIX;"Retirado no Balc&atilde;o"; -   ; -   ;2.000;20;6;0;Cliente 20;20;M;Joao115512
+7645878;Cyber Eden;08/12/2024 16:40;LigaSegura;Enviado;1.258;20,08;5.599;55,99;0;0;Cliente 21;21;M;Usayel
+7645394;Cyber Eden;08/12/2024 15:03;LigaSegura;Enviado;1.258; -   ;2.997;29,97;0;0,25;Cliente 22;22;F;professorotaku
+7644914;Cyber Eden;08/12/2024 13:28;LigaSegura Integrada;Enviado;1.258;16,71;7.456;74,56;0;0,25;Cliente 23;22;M;JNomoto
+7644850;Release Special Booster 2.5;08/12/2024 13:16;LigaSegura;Enviado;1.730;19,35;9.634;96,34;0;0;Cliente 24;22;M;Chamera
+7643342;Release Special Booster 2.5;07/12/2024 23:20;LigaSegura;Enviado;1.730;14;10.500;105;0;0;Cliente 25;23;M;animeab2007
+7639339;Cyber Eden;07/12/2024 12:04;LigaSegura;Enviado;3.309;16,47;27.337;273,37;0;0;Cliente 26;26;M;Izaga
+7639157;Release Special Booster 2.5;07/12/2024 11:35;LigaSegura;Enviado;1.481;14,85;7.295;72,95;0;0;Cliente 27;18;M;Lekarco
+7617727;Release Special Booster 2.5;03/12/2024 17:04;PIX;Enviado;1.730; -   ;29.756;297,56;893;0,19;Cliente 28;26;M;KandaYuu13
+7617242;Release Special Booster 2.0;03/12/2024 15:53;LigaSegura;Enviado;1.972; -   ;2.499;24,99;0;0;Cliente 29;26;F;CRMINARINI
+7617215;Cyber Eden;03/12/2024 15:49;LigaSegura;Enviado;2.503; -   ;4.000;40;0;0;Cliente 30;18;M;Teamtaverna
+7613241;Release Special Booster 2.5;02/12/2024 19:36;LigaSegura;Enviado;1.258;15,48;6.800;68;0;0;Cliente 31;19;M;cirosakai
+7613226;Cyber Eden;02/12/2024 19:34;LigaSegura;Enviado;1.730; -   ;5.900;59;0;0;Cliente 32;25;M;Otto2326
+7608173;Cyber Eden;01/12/2024 20:43;LigaSegura Integrada;Enviado; -   ;37,22;12.500;125;0;0;Cliente 33;33;M;Magodaluz
+7608117;Release Special Booster 2.5;01/12/2024 20:27;PIX;Enviado; -   ;15,91;7.260;72,6;218;0;Cliente 34;29;M;odoraciru
+7607738;World Convergence;01/12/2024 18:59;PIX;Enviado; -   ; -   ;27.520;275,2;826;0;Cliente 35;18;M;odoraciru
+7607271;Cyber Eden;01/12/2024 17:21;PIX;"Retirado no Balc&atilde;o"; -   ;10,29;6.838;68,38;205;0;Cliente 36;18;F;Crimberg
+7606851;World Convergence;01/12/2024 16:05;PIX;Enviado; -   ;26,89;5.500;55;165;30,13;Cliente 37;18;M;vinicius31081993
+7605390;Hackers' Slumber;01/12/2024 09:46;LigaSegura Integrada;Enviado;1.258; -   ;7.520;75,2;0;4,37;Cliente 38;18;M;JNomoto
+7605290;World Convergence;01/12/2024 08:53;LigaSegura;"Retirado no Balc&atilde;o"; -   ;13,69;420;4,2;0;0;Cliente 39;23;M;Henrique_Penido
+7603926;Cyber Eden;30/11/2024 20:39;LigaSegura;Enviado; -   ; -   ;7.439;74,39;0;0,06;Cliente 40;23;M;SKRick
+7603260;World Convergence;30/11/2024 18:20;PIX;Enviado;1.258; -   ;12.499;124,99;375;0,99;Cliente 41;21;M;LONGHI92
+7601095;Cyber Eden;30/11/2024 14:08;LigaSegura;Enviado;1.972; -   ;4.000;40;0;0,02;Cliente 42;25;M;Filipe7777777
+7601053;Release Special Booster 2.0;30/11/2024 14:04;PIX;Enviado; -   ;14;16.000;160;48;8,64;Cliente 43;24;F;vinicius31081993
+7600707;World Convergence;30/11/2024 13:21;PIX;Enviado; -   ;28,09;17.699;176,99;531;0;Cliente 44;27;M;vinicius31081993
+7600494;Release Special Booster 2.5;30/11/2024 12:50;LigaSegura Integrada;Cancelado; -   ; -   ;26.000;260;0;0;Cliente 45;27;M;Magodaluz
+7600076;World Convergence;30/11/2024 11:49;PIX;"Retirado no Balc&atilde;o"; -   ; -   ;280;2,8;8;0,04;Cliente 46;28;M;Crimberg
+7599765;Sinister Order;30/11/2024 11:01;Mercado Pago;Cancelado;1.730; -   ;2.980;29,8;0;0;Cliente 47;19;M;oketratrue
+7599277;Release Special Booster 2.5;30/11/2024 09:19;PIX;Enviado; -   ; -   ;21.959;219,59;659;0,04;Cliente 48;20;M;odoraciru
+7599255;Release Special Booster 2.5;30/11/2024 09:12;PIX;Enviado;1.730; -   ;25.560;255,6;767;1,15;Cliente 49;20;M;Afraniof
+7599241;Cyber Eden;30/11/2024 09:08;LigaSegura Integrada;Enviado;1.730; -   ;41.500;415;0;0;Cliente 50;21;F;Magodaluz
+7566268;Cyber Eden;24/11/2024 12:34;LigaSegura;Enviado;1.258; -   ;7.538;75,38;0;0;Cliente 51;22;M;Willjp
+7548984;Release Special Booster 2.5;21/11/2024 06:57;LigaSegura;Enviado;1.793;18,29;880;8,8;0;0;Cliente 52;22;M;Tptiago8
+7532896;Release Special Booster 2.5;17/11/2024 23:26;LigaSegura;Enviado;1.258;15,87;320;3,2;0;0;Cliente 53;22;M;CyrusX
+7502030;Cyber Eden;11/11/2024 22:15;LigaSegura;Enviado;2.503;21,44;320;3,2;0;0;Cliente 54;23;M;anuah
+7497027;Hackers' Slumber;10/11/2024 22:09;LigaSegura;Enviado;1.258; -   ;1.990;19,9;0;0,02;Cliente 55;26;M;rafael_caldas
+7480558;World Convergence;08/11/2024 00:20;PIX;Cancelado;1.258; -   ;7.520;75,2;0;0,62;Cliente 56;18;M;Seijih
+7474683;Sinister Order;07/11/2024 00:53;LigaSegura;Enviado;3.309; -   ;6.578;65,78;0;0;Cliente 57;26;F;Guilhermeau
+7470632;Hackers' Slumber;06/11/2024 12:59;PIX;Cancelado;1.258; -   ;12.998;129,98;0;0;Cliente 58;26;M;Gustavo769544
+7462437;Hackers' Slumber;04/11/2024 18:57;LigaSegura;Enviado;1.258; -   ;1.196;11,96;0;0,35;Cliente 59;18;M;TheRedGlovedMan
+7461011;Hackers' Slumber;04/11/2024 14:24;LigaSegura;Enviado;1.730;12,6;6.690;66,9;0;0;Cliente 60;19;M;VinyMenezes
+7459599;Sinister Order;04/11/2024 09:31;PIX;Cancelado;1.258;12,56;5.998;59,98;0;0;Cliente 61;25;M;vinicius31081993
+7456680;Release Special Booster 2.0;03/11/2024 14:07;LigaSegura Integrada;Enviado;1.730;12,64;17.038;170,38;0;0;Cliente 62;33;M;SKRick
+7455202;Cyber Eden;02/11/2024 23:45;LigaSegura Integrada;Enviado;1.258;14;5.076;50,76;0;0;Cliente 63;29;M;jkfrankko
+7445480;Cyber Eden;01/11/2024 00:58;LigaSegura Integrada;Cancelado;3.309;19,35;16.198;161,98;0;8,89;Cliente 64;18;F;SKRick
+7443574;Release Special Booster 2.5;31/10/2024 17:41;LigaSegura Integrada;Enviado; -   ;13,67;1.680;16,8;0;0;Cliente 65;18;M;Eduardofp
+7439296;Sinister Order;30/10/2024 20:33;LigaSegura;Enviado;1.481;14;3.790;37,9;0;0;Cliente 66;18;M;chazzbr
+7435534;Cyber Eden;30/10/2024 00:16;PIX;Cancelado;1.258; -   ;12.998;129,98;0;0,93;Cliente 67;18;M;Gustavo769544
+7432954;World Convergence;29/10/2024 15:18;PIX;Enviado; -   ; -   ;4.000;40;0;0,75;Cliente 68;23;M;odoraciru
+7431164;Cyber Eden;29/10/2024 03:56;LigaSegura;Enviado;1.730; -   ;4.280;42,8;0;0;Cliente 69;23;M;Mathews
+7427429;Cyber Eden;28/10/2024 10:25;Mercado Pago;Cancelado;1.258; -   ;80;0,8;0;0;Cliente 70;21;M;DarkOmega931
+7411142;Cyber Eden;24/10/2024 14:58;PIX;Cancelado; -   ; -   ;1.410;14,1;0;0;Cliente 71;25;F;Crimberg
+7410597;Cyber Eden;24/10/2024 13:23;LigaSegura Integrada;Enviado;2.503;17;22.998;229,98;0;0,17;Cliente 72;24;M;Eduardofp
+7410568;World Convergence;24/10/2024 13:18;PIX;Cancelado;1.730;14;14.998;149,98;0;0;Cliente 73;27;M;sabado
+7410567;Hackers' Slumber;24/10/2024 13:18;PIX;Cancelado;1.258;17,16;4.000;40;0;3,55;Cliente 74;27;M;Toxyz
+7410555;World Convergence;24/10/2024 13:16;Pagseguro;Cancelado;1.258;37,22;18.996;189,96;0;0,19;Cliente 75;28;M;aborbaborba
+7405877;Hackers' Slumber;23/10/2024 12:57;Pagseguro;Cancelado;1.258;19,82;80;0,8;0;0;Cliente 76;19;M;DarkOmega931
+7405512;World Convergence;23/10/2024 11:29;LigaSegura Integrada;Enviado;1.258;19,35;53.292;532,92;0;0,78;Cliente 77;20;M;odoraciru
+7276299;Cyber Eden;27/09/2024 20:59;PIX;"Retirado no Balc&atilde;o";1.901;16,26;100;1;0;0;Cliente 78;20;F;DarkOmega931
+9358035;World Convergence;04/10/2025 18:09;PIX;Aguardando Pagamento; -   ;14;8.800;1;44;0;Cliente 79;21;M;sabado
+9358018;Sinister Order;04/10/2025 18:06;PIX;Aguardando Pagamento; -   ;18,28;42.000;169,6;21;0;Cliente 80;22;M;sabado
+9357984;Release Special Booster 2.5;04/10/2025 18:02;PIX;Aguardando Pagamento;3.722; -   ;15.000;55,15;75;2,76;Cliente 81;22;M;sabado
+9355231;World Convergence;04/10/2025 13:32;PagSeguro AtÃ© 3x Sem Juros;Pagamento efetuado - Aguardando envio; -   ;26,73;3.800;522,4;0;0;Cliente 82;22;M;Withengar
+9355152;Cyber Eden;04/10/2025 13:24;PagSeguro AtÃ© 3x Sem Juros;Pagamento efetuado - Aguardando envio;6.556;14,49;20.000;32,6;0;0;Cliente 83;23;M;Withengar
+9342241;World Convergence;02/10/2025 17:16;PIX;Enviado;1.935;14;58.600;8,45;293;0;Cliente 84;26;M;hidekimaki
+9341295;Sinister Order;02/10/2025 15:10;PIX;Aguardando Pagamento;2.689;14,01;6.060;24,3;303;0;Cliente 85;18;F;alocairo
+9341253;Cyber Eden;02/10/2025 15:03;PIX;Enviado;1.392; -   ;8.600;3;43;0,15;Cliente 86;26;M;nicenepi
+9339649;Sinister Order;02/10/2025 11:21;LigaSegura;Enviado;2.512;14;2.400;227,15;0;0;Cliente 87;26;M;MuriMON
+9338211;Hackers' Slumber;02/10/2025 01:23;LigaSegura;Enviado;1.095; -   ;9.000;4;0;0,02;Cliente 88;18;M;KingAbacaxi
+9334269;Release Special Booster 2.0;01/10/2025 15:53;PIX;"Retirado no Balc&atilde;o"; -   ;14,44;1.880;17;94;0,85;Cliente 89;19;M;DarkOmega931
+9326022;Release Special Booster 2.5;30/09/2025 09:39;PIX;Enviado;1.400;18,65;64.280;20,2;3214;1,01;Cliente 90;25;M;Agnaz
+9325352;Cyber Eden;30/09/2025 02:27;PIX;Cancelado;1.935; -   ;6.310;3;316;0,15;Cliente 91;33;M;alocairo
+9315592;Release Special Booster 2.0;28/09/2025 12:06;LigaSegura;Enviado;1.400;14;15.000;59,8;0;0;Cliente 92;29;F;Warvikingr
+9313812;Release Special Booster 2.5;27/09/2025 20:51;LigaSegura;Enviado;1.755; -   ;25.900;152,2;0;7,61;Cliente 93;18;M;Dalmata
+9306271;Hackers' Slumber;26/09/2025 19:33;LigaSegura;Enviado;1.400; -   ;31.000;4;0;0,02;Cliente 94;18;M;AzureBruno
+9295803;Release Special Booster 2.0;25/09/2025 11:47;LigaSegura;Enviado;2.689; -   ;1.000;23,6;0;1,18;Cliente 95;18;M;Naice
+9294591;Release Special Booster 2.0;25/09/2025 02:16;PIX;Enviado;1.400;19,35;23.000;125;115;0;Cliente 96;18;M;jailsonsl
+9293904;Sinister Order;24/09/2025 22:53;Mercado Pago;"Retirado no Balc&atilde;o"; -   ;16,51;400;40;0;0;Cliente 97;23;M;Hooligaang
+9293892;Cyber Eden;24/09/2025 22:49;Mercado Pago;"Retirado no Balc&atilde;o"; -   ;14;4.100;19,4;0;0,97;Cliente 98;23;M;Hooligaang
+9288723;Release Special Booster 2.5;24/09/2025 08:54;PagSeguro AtÃ© 3x Sem Juros;Enviado;2.008; -   ;2.200;2,4;0;0,12;Cliente 99;21;F;Ericke
+9288704;Release Special Booster 2.5;24/09/2025 08:48;PIX;Enviado; -   ;14;500;50;25;0;Cliente 100;25;M;RafaelFarias14
+9287406;Cyber Eden;23/09/2025 22:14;PIX;Enviado;1.671;14;5.000;135,2;25;6,76;Cliente 101;24;M;bollhas123@gmail.com
+9286252;Cyber Eden;23/09/2025 18:59;Mercado Pago;Cancelado;1.935;13,48;46.000;56,05;0;0;Cliente 102;27;M;Dalmata
+9282043;Cyber Eden;23/09/2025 04:29;LigaSegura;Enviado;1.400;20,05;2.500;142,4;0;0;Cliente 103;27;M;Bruno138491
+9281508;Hackers' Slumber;22/09/2025 23:27;LigaSegura;Enviado;1.647;14,6;8.000;65;0;3,25;Cliente 104;28;M;Piter_cp
+9280077;World Convergence;22/09/2025 18:50;PagSeguro AtÃ© 3x Sem Juros;Enviado;1.485;17,34;15.000;1;0;0;Cliente 105;19;M;nicenepi
+9279907;Hackers' Slumber;22/09/2025 18:19;PIX;"Retirado no Balc&atilde;o"; -   ;10,53;3.800;24;19;0,12;Cliente 106;20;F;Shadow_J
+9278820;Cyber Eden;22/09/2025 15:18;PagSeguro AtÃ© 3x Sem Juros;Enviado; -   ;14;800;53,9;0;0;Cliente 107;20;M;Alison0206
+9277735;Release Special Booster 2.0;22/09/2025 12:11;PagSeguro AtÃ© 3x Sem Juros;Enviado; -   ; -   ;2.800;16,17;0;0,81;Cliente 108;21;M;Nicola
+9277624;Cyber Eden;22/09/2025 11:51;PagSeguro AtÃ© 3x Sem Juros;Enviado;1.548;15,25;87.430;225,8;0;11,29;Cliente 109;22;M;Nicola
+9277180;Release Special Booster 2.5;22/09/2025 10:31;LigaSegura;"Retirado no Balc&atilde;o"; -   ; -   ;2.400;5,75;0;0,29;Cliente 110;22;M;LuanValdetaro
+9276756;Sinister Order;22/09/2025 08:30;LigaSegura;Enviado;3.722;14;10.400;1;0;0;Cliente 111;22;M;Naice
+9276282;Cyber Eden;22/09/2025 00:53;LigaSegura;Enviado;1.591; -   ;8.000;25;0;0;Cliente 112;23;M;kzVee
+9272841;Cyber Eden;21/09/2025 11:14;LigaSegura;Enviado; -   ;15,76;21.000;8;0;0;Cliente 113;26;F;zepelinn
+9272282;Cyber Eden;21/09/2025 05:55;LigaSegura;Enviado;1.029; -   ;3.000;5,75;0;0,29;Cliente 114;18;M;Bruno138491
+9271918;Hackers' Slumber;21/09/2025 00:41;PIX;Enviado;2.689; -   ;60.255;1,1;3013;0;Cliente 115;26;M;hidekimaki
+9271502;Hackers' Slumber;20/09/2025 22:07;PIX;"Retirado no Balc&atilde;o"; -   ;37,22;8.745;166,34;437;8,32;Cliente 116;26;M;XCrossWAR
+9270987;Cyber Eden;20/09/2025 19:32;LigaSegura;Enviado;1.369;22,95;11.000;171,27;0;0;Cliente 117;18;M;zepelinn
+9270901;Release Special Booster 2.5;20/09/2025 19:13;PIX;Enviado; -   ; -   ;12.000;46,2;6;0;Cliente 118;19;M;HeavenFabio
+9269597;Cyber Eden;20/09/2025 16:13;PIX;"Retirado no Balc&atilde;o"; -   ;13,92;1.980;28;99;0;Cliente 119;25;M;Crimberg
+9267675;Cyber Eden;20/09/2025 12:46;PIX;Enviado; -   ; -   ;4.000;8,3;2;0,42;Cliente 120;33;F;Girasteg
+9266327;Release Special Booster 2.5;20/09/2025 08:23;PIX;Enviado;1.400;17,15;172.800;163,5;864;0;Cliente 121;29;M;Slasho
+9266133;Sinister Order;20/09/2025 03:37;PagSeguro AtÃ© 3x Sem Juros;Enviado;2.809; -   ;59.000;5;0;0;Cliente 122;18;M;Eduardofp
+9265949;Release Special Booster 2.5;20/09/2025 01:20;Mercado Pago;"Retirado no Balc&atilde;o"; -   ;18,99;800;75,2;0;3,76;Cliente 123;18;M;Hooligaang
+9265900;Release Special Booster 2.5;20/09/2025 00:57;PIX;"Retirado no Balc&atilde;o"; -   ;15,16;800;174,05;4;0,87;Cliente 124;18;M;Crimberg
+9260378;Release Special Booster 2.0;19/09/2025 11:39;PagSeguro AtÃ© 3x Sem Juros;"Retirado no Balc&atilde;o"; -   ;16,18;400;200;0;0,1;Cliente 125;18;M;JNomoto
+9252737;Release Special Booster 2.0;17/09/2025 22:47;PIX;Aguardando Retirada; -   ;13,71;80;106,2;4;0;Cliente 126;23;M;kaix
+9247438;Hackers' Slumber;17/09/2025 01:10;PIX;Enviado; -   ;13,49;2.306;21,6;115;0;Cliente 127;23;F;Tofim
+9237624;Release Special Booster 2.5;15/09/2025 13:00;Mercado Pago;"Retirado no Balc&atilde;o"; -   ;14,32;2.620;80,5;0;0;Cliente 128;21;M;Hooligaang
+9224581;Release Special Booster 2.0;12/09/2025 20:02;Mercado Pago;"Retirado no Balc&atilde;o"; -   ;14,82;2.540;20,59;0;1,03;Cliente 129;25;M;Hooligaang
+9211538;Cyber Eden;10/09/2025 18:20;PagSeguro AtÃ© 3x Sem Juros;Enviado;1.829; -   ;14.560;59,7;0;0;Cliente 130;24;M;Magodaluz
+9202259;Release Special Booster 2.5;09/09/2025 10:31;LigaSegura;Enviado;1.587;13,71;290;722,4;0;0;Cliente 131;27;M;marsilipe
+9200984;World Convergence;08/09/2025 23:12;PagSeguro AtÃ© 3x Sem Juros;Enviado;2.144;11,87;15.050;4;0;0;Cliente 132;27;M;pedrobordin00
+9198053;Release Special Booster 2.5;08/09/2025 14:43;PIX;Enviado; -   ;13,71;400;72,4;2;3,62;Cliente 133;28;M;Luizin
+9196200;Hackers' Slumber;08/09/2025 08:25;PIX;Enviado; -   ;10,48;12.400;70;62;0;Cliente 134;19;F;Sovereign
+9194930;Hackers' Slumber;07/09/2025 21:26;PagSeguro AtÃ© 3x Sem Juros;Enviado; -   ;14;18.625;58,05;0;0;Cliente 135;20;M;Luizin
+9188953;Cyber Eden;06/09/2025 16:36;PagSeguro AtÃ© 3x Sem Juros;"Retirado no Balc&atilde;o"; -   ; -   ;5.000;22,2;0;1,11;Cliente 136;20;M;Hooligaang
+9188426;World Convergence;06/09/2025 15:39;PIX;Enviado; -   ;16,18;7.000;173;35;0;Cliente 137;21;M;RafaelFarias14
+9184922;Release Special Booster 2.5;06/09/2025 01:42;LigaSegura;Enviado;1.260; -   ;3.020;138,96;0;0;Cliente 138;22;M;sephimax
+9184917;Sinister Order;06/09/2025 01:39;LigaSegura;Cancelado;1.256;13,3;2.780;7,2;0;0;Cliente 139;22;M;sephimax
+9184906;Cyber Eden;06/09/2025 01:36;LigaSegura;Cancelado;1.264;15,61;3.340;39,8;0;0;Cliente 140;22;M;sephimax
+9182324;World Convergence;05/09/2025 18:06;LigaSegura;Cancelado;1.400;21,61;21.125;508,45;0;25,42;Cliente 141;23;F;Vinibeserra
+9178428;Release Special Booster 2.5;05/09/2025 09:29;PIX;Enviado;1.935; -   ;17.775;6,2;889;0,31;Cliente 142;26;M;Alekz957557
+9178345;Hackers' Slumber;05/09/2025 09:05;PagSeguro AtÃ© 3x Sem Juros;Enviado;1.367;29,26;10.900;648;0;3,24;Cliente 143;18;M;Luizin
+9178273;Sinister Order;05/09/2025 08:45;PagSeguro AtÃ© 3x Sem Juros;Enviado;1.400;16,94;17.800;40,7;0;2,04;Cliente 144;26;M;Sovereign
+9175533;Hackers' Slumber;04/09/2025 18:11;PIX;Cancelado; -   ;16,73;18.600;24,45;93;1,22;Cliente 145;26;M;havycraft
+9175147;Cyber Eden;04/09/2025 17:14;PIX;"Retirado no Balc&atilde;o"; -   ;17,85;1.500;27,9;75;0;Cliente 146;26;M;LowGH
+9167317;World Convergence;03/09/2025 12:56;PagSeguro AtÃ© 3x Sem Juros;"Retirado no Balc&atilde;o"; -   ; -   ;10.000;12,49;0;0,62;Cliente 147;18;M;Hooligaang
+9167193;Cyber Eden;03/09/2025 12:35;PagSeguro AtÃ© 3x Sem Juros;Enviado; -   ; -   ;2.400;58,5;0;2,93;Cliente 148;19;F;Alison0206
+9162964;Cyber Eden;02/09/2025 17:39;PagSeguro AtÃ© 3x Sem Juros;Enviado; -   ;13,71;13.000;250;0;0;Cliente 149;25;M;HeavenFabio
+9162764;Cyber Eden;02/09/2025 17:11;PIX;Cancelado;1.700;20,98;3.400;50,75;17;0;Cliente 150;33;M;skyred11
+9162631;Release Special Booster 2.0;02/09/2025 16:53;PagSeguro AtÃ© 3x Sem Juros;Enviado;1.400;14,98;19.000;65;0;0;Cliente 151;29;M;Digimooon
+9160555;Release Special Booster 2.5;02/09/2025 11:30;PIX;Enviado;1.716;13,71;7.100;111,8;355;0;Cliente 152;18;M;Enomatem
+9159781;Cyber Eden;02/09/2025 08:48;PIX;Enviado;3.722;18,94;38.000;130,8;19;0;Cliente 153;18;M;Rata39
+9159488;Sinister Order;02/09/2025 04:26;PagSeguro AtÃ© 3x Sem Juros;Enviado;1.982;17,72;21.800;86;0;0,43;Cliente 154;18;M;Alison0206
+9159261;Sinister Order;02/09/2025 01:11;PIX;Enviado;1.935;16,46;15.600;206,2;78;0;Cliente 155;18;F;Girasteg
+9158715;Sinister Order;01/09/2025 22:50;LigaSegura;Enviado;1.626;9,48;2.185;123,2;0;0;Cliente 156;23;M;vovojujutsu
+9158190;Cyber Eden;01/09/2025 21:21;LigaSegura;Cancelado;1.400; -   ;100;65;0;0;Cliente 157;23;M;gat
+9156379;Cyber Eden;01/09/2025 16:08;LigaSegura;Enviado;1.828; -   ;16.960;1,65;0;0,08;Cliente 158;21;M;Qjoww
+9154284;Hackers' Slumber;01/09/2025 10:14;PIX;Enviado; -   ;16,67;5.515;260;276;0;Cliente 159;25;M;Gokudr
+9154209;World Convergence;01/09/2025 10:01;PagSeguro AtÃ© 3x Sem Juros;Cancelado;2.673; -   ;52.240;35;0;1,75;Cliente 160;24;M;Rengoku
+9146047;World Convergence;30/08/2025 14:47;LigaSegura;Enviado;1.449;14;3.260;441,75;0;0;Cliente 161;27;M;GodMon
+9142816;Cyber Eden;29/08/2025 23:19;LigaSegura;Enviado;1.400;19,35;845;568,2;0;28,41;Cliente 162;27;F;TatideLuca
+9138158;Release Special Booster 2.5;29/08/2025 11:56;LigaSegura;Enviado;1.401;17,34;2.430;60;0;0;Cliente 163;28;M;Toshi008
+9135693;World Convergence;28/08/2025 21:21;PIX;Cancelado; -   ;14;300;50;15;0;Cliente 164;19;M;Henrique424741
+9132001;Sinister Order;28/08/2025 11:20;PagSeguro AtÃ© 3x Sem Juros;Enviado;1.400;29,22;22.715;19,25;0;0;Cliente 165;20;M;PaiCthulhu
+9129762;World Convergence;27/08/2025 20:33;PIX;Enviado; -   ; -   ;400;80;2;0,04;Cliente 166;20;M;DMEWTWO
+9129237;Hackers' Slumber;27/08/2025 19:03;PIX;Enviado;1.444; -   ;1.700;43,2;85;2,16;Cliente 167;21;M;DMEWTWO
+9124587;Sinister Order;26/08/2025 21:49;PIX;Cancelado;1.865;15,27;2.020;110;101;0,55;Cliente 168;22;M;Isumaeru
+9122728;Release Special Booster 2.5;26/08/2025 16:45;PIX;Enviado; -   ;19,35;300;184,6;15;0;Cliente 169;22;F;IanLucca
+9122432;Cyber Eden;26/08/2025 16:05;LigaSegura;Enviado;1.400;14;5.980;237;0;11,85;Cliente 170;22;M;Mexus
+9119108;Sinister Order;25/08/2025 23:10;PIX;Enviado; -   ;19,35;15.220;525;761;26,25;Cliente 171;23;M;SolomonKane
+9112366;Sinister Order;24/08/2025 17:59;PIX;Enviado; -   ;37,22;400;640;2;0;Cliente 172;26;M;Henri000
+9109762;Cyber Eden;24/08/2025 00:07;PIX;Enviado; -   ;21,44;2.360;12,8;118;0,64;Cliente 173;18;M;SolomonKane
+9109489;Release Special Booster 2.0;23/08/2025 22:29;LigaSegura;Enviado;1.935;16,52;12.500;380;0;0;Cliente 174;26;M;SolomonKane
+9108954;Hackers' Slumber;23/08/2025 19:44;LigaSegura;Enviado;1.651;17,41;4.000;248,1;0;0;Cliente 175;26;M;KonTheFox
+9105246;Hackers' Slumber;23/08/2025 12:01;PIX;Enviado;1.400;14;1.940;65;97;0;Cliente 176;18;F;Brazileiro
+9098269;Release Special Booster 2.5;22/08/2025 10:27;PIX;Enviado; -   ;20,05;240;60;12;0;Cliente 177;19;M;Eliksnyr
+9097106;Hackers' Slumber;21/08/2025 23:33;LigaSegura;Enviado;1.400; -   ;5.000;180;0;0,6;Cliente 178;25;M;YoraeYaminonaka
+9084262;Cyber Eden;20/08/2025 00:55;PIX;Cancelado;1.400;14;13.520;34,51;676;1,73;Cliente 179;33;M;BrunoKO
+9082962;Cyber Eden;19/08/2025 20:33;LigaSegura;Enviado;1.348; -   ;5.605;104,97;0;5,25;Cliente 180;29;M;snipz
+9078666;Cyber Eden;19/08/2025 08:20;LigaSegura;Enviado;2.005;20,05;14.240;60;0;0;Cliente 181;18;M;luisofr
+9073826;Cyber Eden;18/08/2025 11:51;PIX;Enviado;1.460;19,35;6.500;100;325;0;Cliente 182;18;M;LeooM
+9071332;Sinister Order;17/08/2025 20:20;LigaSegura;Cancelado;1.734;26,89;100;131,91;0;0;Cliente 183;18;F;dekapito2
+9068180;Cyber Eden;17/08/2025 05:05;PIX;Enviado;1.053;26,89;2.400;76,5;12;0;Cliente 184;18;M;kannom
+9059640;Hackers' Slumber;15/08/2025 19:08;LigaSegura;Enviado;1.400; -   ;5.390;8;0;0,04;Cliente 185;23;M;miguelmartignago
+9058420;Sinister Order;15/08/2025 16:36;PIX;Enviado; -   ;21,44;1.617;17,82;81;0;Cliente 186;23;M;RafaelFarias14
+9056439;Cyber Eden;15/08/2025 12:30;PIX;Enviado;1.525;25,12;22.580;114,05;1129;0,57;Cliente 187;21;M;Chross
+9054133;World Convergence;14/08/2025 22:48;PIX;"Retirado no Balc&atilde;o"; -   ;19,35;575;174;29;0,87;Cliente 188;25;M;fpassos
+9050443;World Convergence;14/08/2025 13:24;LigaSegura;Cancelado;1.400; -   ;100;71,79;0;3,59;Cliente 189;24;M;RyuSBO
+9042332;Release Special Booster 2.0;13/08/2025 08:02;LigaSegura;Enviado; -   ;23,71;2.500;39,89;0;0;Cliente 190;27;F;Itaznorb
+9040084;Sinister Order;12/08/2025 19:04;LigaSegura;Cancelado;1.576; -   ;800;105;0;0;Cliente 191;27;M;HeavenFabio
+9035135;Hackers' Slumber;11/08/2025 22:54;PIX;Cancelado; -   ;19,35;575;204;29;0;Cliente 192;28;M;fpassos
+9026258;Cyber Eden;10/08/2025 08:29;LigaSegura;"Retirado no Balc&atilde;o"; -   ;16,52;110;99,8;0;4,99;Cliente 193;19;M;Sebastiao128582
+9020877;Cyber Eden;09/08/2025 12:19;PIX;Enviado;3.722; -   ;16.634;509,98;832;2,55;Cliente 194;20;M;vcfo
+9012150;Cyber Eden;08/08/2025 02:03;LigaSegura;Cancelado;2.295;29,92;17.127;390;0;1,95;Cliente 195;20;M;Ryamn
+9011466;Sinister Order;07/08/2025 22:58;LigaSegura;Aguardando Retirada; -   ;19,35;4.620;340;0;0;Cliente 196;21;M;Sturz
+9007287;World Convergence;07/08/2025 13:28;PagSeguro AtÃ© 3x Sem Juros;Cancelado;1.392;14;2.800;247,24;0;0;Cliente 197;22;F;KingYuri2017
+9006648;Cyber Eden;07/08/2025 11:57;PIX;"Retirado no Balc&atilde;o"; -   ;21,44;830;195;42;0;Cliente 198;22;M;missael_gd@hotmail.com
+9005303;World Convergence;07/08/2025 02:53;LigaSegura;Enviado;1.715;14;16.350;65;0;0;Cliente 199;22;M;Dannaka
+9003816;Cyber Eden;06/08/2025 21:08;PagSeguro AtÃ© 3x Sem Juros;Enviado; -   ;22,09;500;136;0;0;Cliente 200;23;M;lucasGarcia
+8998869;Cyber Eden;06/08/2025 08:55;PIX;Enviado;1.899;19,35;7.520;164,98;376;0;Cliente 201;26;M;luscaslimma
+8993961;Sinister Order;05/08/2025 15:01;PIX;Enviado;1.516; -   ;17.405;3,5;87;0,18;Cliente 202;18;M;Knuy
+8989707;Hackers' Slumber;04/08/2025 20:06;PIX;Enviado;1.618;14;20.000;140;10;0;Cliente 203;26;M;DMEWTWO
+8983983;Release Special Booster 2.5;03/08/2025 20:05;LigaSegura;Enviado;1.371; -   ;10.620;11,49;0;0,57;Cliente 204;26;F;Abare
+8963655;Release Special Booster 2.5;31/07/2025 17:05;LigaSegura;Enviado;1.349; -   ;2.160;190;0;0,95;Cliente 205;18;M;Renan299142
+8962486;World Convergence;31/07/2025 14:50;LigaSegura;Enviado;1.432; -   ;8.050;11,5;0;0,58;Cliente 206;19;M;Toshi008
+8952847;Release Special Booster 2.5;29/07/2025 22:52;PIX;Enviado;1.482;28,09;2.059;209;103;0;Cliente 207;25;M;Tofim
+8939948;World Convergence;27/07/2025 18:20;PagSeguro AtÃ© 3x Sem Juros;Enviado; -   ; -   ;5.970;5;0;0,25;Cliente 208;33;M;Itaznorb
+8938449;Cyber Eden;27/07/2025 13:14;PagSeguro AtÃ© 3x Sem Juros;Enviado;1.371;19,35;72.240;240;0;0;Cliente 209;29;M;vassao
+8937067;Hackers' Slumber;26/07/2025 23:01;LigaSegura;Enviado;1.187;37,22;400;0,5;0;0,03;Cliente 210;18;M;NosakaBR
+8928076;World Convergence;25/07/2025 16:39;PIX;Cancelado;1.371; -   ;7.240;95;362;4,75;Cliente 211;18;F;mycon11
+8924671;World Convergence;25/07/2025 02:56;PagSeguro AtÃ© 3x Sem Juros;Enviado;1.048;14;7.000;35;0;1,75;Cliente 212;18;M;Kasin
+8918683;Hackers' Slumber;24/07/2025 08:52;Mercado Pago;Enviado;1.400;16,52;5.805;159,95;0;0;Cliente 213;18;M;Lescuite
+8916705;Release Special Booster 2.5;23/07/2025 19:28;PIX;"Retirado no Balc&atilde;o"; -   ;14;2.220;180;111;0,09;Cliente 214;23;M;LowGH
+8915713;Cyber Eden;23/07/2025 17:37;LigaSegura;Enviado;1.618;19,35;17.300;65,1;0;3,26;Cliente 215;23;M;Nikin
+8911586;Release Special Booster 2.5;22/07/2025 23:01;LigaSegura;Enviado; -   ; -   ;13.896;13,25;0;0,66;Cliente 216;21;M;luckyduck
+8897095;World Convergence;20/07/2025 12:28;LigaSegura;Cancelado;1.330; -   ;720;65;0;3,25;Cliente 217;25;M;kaykyalley
+8895247;Release Special Booster 2.0;19/07/2025 20:21;LigaSegura;Enviado;1.561;37,22;3.980;116;0;0,58;Cliente 218;24;F;IanLucca
+8886491;World Convergence;18/07/2025 15:52;PIX;Cancelado;2.161; -   ;50.845;350;2542;1,75;Cliente 219;27;M;talesro
+8885035;Cyber Eden;18/07/2025 13:01;PIX;Enviado; -   ;14;620;75;31;0;Cliente 220;27;M;RafaelFarias14
+8884985;Hackers' Slumber;18/07/2025 12:54;PIX;Cancelado;2.926;19,35;64.800;100;324;0,05;Cliente 221;28;M;Dragleik
+8881812;World Convergence;17/07/2025 20:12;PIX;Enviado;1.694; -   ;4.070;75;204;3,75;Cliente 222;19;M;RafaelFarias14
+8880089;Release Special Booster 2.5;17/07/2025 16:32;PIX;Cancelado;1.673;19,35;2.445;116;122;0,58;Cliente 223;20;M;RafaelFarias14
+8862400;Cyber Eden;14/07/2025 20:20;LigaSegura;Enviado;1.785; -   ;2.790;130;0;0,65;Cliente 224;20;M;Eliksnyr
+8846542;Hackers' Slumber;11/07/2025 21:32;PIX;"Retirado no Balc&atilde;o"; -   ;29,92;1.249;569,97;62;2,85;Cliente 225;21;F;Hooligaang
+8843482;World Convergence;11/07/2025 15:01;PIX;"Retirado no Balc&atilde;o"; -   ;15,48;5.850;150;293;0;Cliente 226;22;M;Crimberg
+8840805;Cyber Eden;11/07/2025 07:36;PagSeguro AtÃ© 3x Sem Juros;Enviado;1.371; -   ;25.000;6,8;0;0,34;Cliente 227;22;M;gabriel_gambaroni2@
+8839363;Sinister Order;10/07/2025 21:30;Mercado Pago;Enviado;2.098; -   ;5.075;30,18;0;0;Cliente 228;22;M;RAFILDO
+8826692;Cyber Eden;08/07/2025 23:55;LigaSegura;Enviado;1.498; -   ;6.500;100;0;0;Cliente 229;23;M;Gallzh
+8825726;Cyber Eden;08/07/2025 20:56;LigaSegura;Enviado;1.371; -   ;11.180;4,75;0;0,24;Cliente 230;26;M;klonoa3311
+8824330;Cyber Eden;08/07/2025 17:59;LigaSegura;Enviado;1.894; -   ;13.080;260;0;0;Cliente 231;18;M;Renno29
+8817705;Hackers' Slumber;07/07/2025 18:10;PIX;Cancelado;1.772;19,35;8.600;100;43;0,05;Cliente 232;26;F;skyred11
+8799232;Release Special Booster 2.5;04/07/2025 16:25;LigaSegura;Enviado;1.646;16,52;20.620;5;0;0;Cliente 233;26;M;luckyduck
+8796788;Release Special Booster 2.5;04/07/2025 10:48;LigaSegura;Enviado;948;15,48;12.320;130;0;0;Cliente 234;18;M;Thelian
+8791637;Release Special Booster 2.5;03/07/2025 13:55;LigaSegura;"Retirado no Balc&atilde;o"; -   ; -   ;6.500;18;0;0;Cliente 235;19;M;Virginia800541
+8790842;World Convergence;03/07/2025 11:53;PIX;"Retirado no Balc&atilde;o"; -   ;14;165;65;8;0;Cliente 236;25;M;HyFlamus
+8784063;Cyber Eden;02/07/2025 10:20;Mercado Pago;Enviado;1.667;16,52;26.000;35;0;0;Cliente 237;33;M;gamezface
+8780065;Cyber Eden;01/07/2025 16:24;PIX;"Retirado no Balc&atilde;o"; -   ;16,46;3.500;313,99;175;9,42;Cliente 238;29;M;Guilrik
+8773635;Release Special Booster 2.0;30/06/2025 14:33;PagSeguro AtÃ© 3x Sem Juros;Enviado;1.400;24,58;44.175;97,97;0;0;Cliente 239;18;F;Douglascamargo
+8773083;Cyber Eden;30/06/2025 13:03;PIX;Enviado;1.935;13,71;56.820;60,49;2841;0;Cliente 240;18;M;Gokudr
+8772410;Release Special Booster 2.5;30/06/2025 11:13;PagSeguro AtÃ© 3x Sem Juros;Cancelado;1.734; -   ;6.000;6,33;0;0,32;Cliente 241;18;M;skyred11
+8758968;Cyber Eden;27/06/2025 15:04;LigaSegura;Enviado;1.400;21,61;5.000;14,5;0;0;Cliente 242;18;M;RyuSBO
+8753897;Release Special Booster 2.5;26/06/2025 16:21;LigaSegura;Enviado;2.922; -   ;1.925;32,1;0;0;Cliente 243;23;M;nexusjulio
+8753786;Release Special Booster 2.5;26/06/2025 16:01;PIX;"Retirado no Balc&atilde;o"; -   ;15,16;8.000;130;4;0;Cliente 244;23;M;LowGH
+8752127;Cyber Eden;26/06/2025 10:54;PIX;Cancelado; -   ;16,18;4.320;100;216;0;Cliente 245;21;M;Gokudr
+8750743;Release Special Booster 2.5;25/06/2025 22:21;PIX;Cancelado;1.527;13,71;11.000;2500;55;1,25;Cliente 246;25;F;hugghost
+8750733;Cyber Eden;25/06/2025 22:18;PagSeguro AtÃ© 3x Sem Juros;Enviado;1.935; -   ;18.460;59,99;0;0,03;Cliente 247;24;M;lucasGarcia
+8750647;Cyber Eden;25/06/2025 21:57;PIX;Enviado;1.400;23,2;23.700;141,73;1185;7,09;Cliente 248;27;M;Henri000
+8750628;World Convergence;25/06/2025 21:54;PIX;Cancelado;1.935;13,71;52.500;72;2625;0;Cliente 249;27;M;Gokudr
+8750612;Cyber Eden;25/06/2025 21:50;PagSeguro AtÃ© 3x Sem Juros;Enviado;3.722;15,16;64.000;540;0;0;Cliente 250;28;M;HeavenFabio
+8750602;Cyber Eden;25/06/2025 21:48;PIX;Cancelado;2.144;16,18;1.280;25;64;1,25;Cliente 251;19;M;Dragleik
+8749942;Cyber Eden;25/06/2025 19:29;LigaSegura;Enviado;1.652;13,71;38.000;70;0;0;Cliente 252;20;M;Itaznorb
+8749060;Cyber Eden;25/06/2025 17:19;PagSeguro AtÃ© 3x Sem Juros;Enviado;1.741; -   ;24.810;180;0;0;Cliente 253;20;F;CaboFagundes
+8746685;Release Special Booster 2.5;25/06/2025 10:20;LigaSegura;Enviado;1.400;13,71;6.500;43,5;0;2,18;Cliente 254;21;M;artdavol@
+8743010;Sinister Order;24/06/2025 15:28;PagSeguro AtÃ© 3x Sem Juros;Cancelado;2.005;24,58;6.000;180;0;0;Cliente 255;22;M;skyred11
+8727999;Sinister Order;21/06/2025 13:54;PagSeguro AtÃ© 3x Sem Juros;"Retirado no Balc&atilde;o"; -   ;13,71;18.000;180;60;0;Cliente 256;22;M;Hooligaang
+8720866;Hackers' Slumber;20/06/2025 11:36;PIX;Enviado;1.400;36,39;3.451;17,5;173;0,88;Cliente 257;22;M;kannom
+8720719;Cyber Eden;20/06/2025 11:12;PIX;"Retirado no Balc&atilde;o"; -   ; -   ;10.497;1,44;525;0;Cliente 258;23;M;Huntterr00
+8708372;Sinister Order;17/06/2025 22:00;PagSeguro AtÃ© 3x Sem Juros;Cancelado;2.005;23,2;6.000;60,89;0;0;Cliente 259;26;M;skyred11
+8703629;Sinister Order;17/06/2025 08:40;LigaSegura;Enviado;1.935; -   ;10.000;172;0;0,86;Cliente 260;18;F;vhuebes
+8702012;Sinister Order;16/06/2025 20:23;LigaSegura;Enviado;2.689;15,16;13.191;360;0;0,18;Cliente 261;26;M;arclemwtf
+8701093;Sinister Order;16/06/2025 17:41;LigaSegura;Enviado;2.689;38,56;7.650;180;0;0;Cliente 262;26;M;JoaoPedroFreireBernardes
+8698374;Sinister Order;16/06/2025 10:39;PIX;Enviado; -   ;39,29;800;720;4;0,36;Cliente 263;18;M;wellington_nasa@hotmail.com
+8698020;Cyber Eden;16/06/2025 09:18;LigaSegura;Enviado;2.144;12,94;1.782;328,9;0;16,45;Cliente 264;19;M;Kinder147
+8695333;Hackers' Slumber;15/06/2025 17:06;PIX;Enviado;2.512;17,81;11.405;127,96;57;0;Cliente 265;25;M;wellington_nasa@hotmail.com
+8694493;Cyber Eden;15/06/2025 14:16;PIX;Enviado;1.935;24,7;17.400;360;87;0;Cliente 266;33;M;Rata39
+8694258;Cyber Eden;15/06/2025 13:31;PIX;Enviado; -   ;12,94;7.179;85,19;359;4,26;Cliente 267;29;F;KaiserLuc
+8694039;Hackers' Slumber;15/06/2025 12:31;PagSeguro AtÃ© 3x Sem Juros;Enviado;2.371;30,86;3.989;666;0;0;Cliente 268;18;M;KaiserLuc
+8692601;World Convergence;14/06/2025 21:59;PIX;"Retirado no Balc&atilde;o"; -   ;12,94;10.500;65;0;0;Cliente 269;18;M;dnmyuri@
+8692121;Release Special Booster 2.5;14/06/2025 19:41;LigaSegura;Enviado;1.935;30,86;20.400;666;0;0;Cliente 270;18;M;kzVee
+8687887;Release Special Booster 2.5;14/06/2025 10:49;PIX;Enviado;1.652;85,68;9.980;720;499;0;Cliente 271;18;M;dhv_fisica
+8686852;Cyber Eden;14/06/2025 00:40;PIX;Enviado; -   ;25,25;50.998;139,94;255;0,07;Cliente 272;23;M;Dragleik
+8686848;World Convergence;14/06/2025 00:38;PIX;Enviado;2.992;15,5;39.000;152,25;195;7,61;Cliente 273;23;M;Dragleik
+8686775;World Convergence;14/06/2025 00:12;PagSeguro AtÃ© 3x Sem Juros;Enviado;1.935; -   ;34.000;38,75;0;0;Cliente 274;21;F;brunno2932
+8686627;Cyber Eden;13/06/2025 23:29;Mercado Pago;Enviado;1.400; -   ;24.724;1;0;0;Cliente 275;25;M;vhshimizu
+8686456;Hackers' Slumber;13/06/2025 22:50;LigaSegura;Cancelado;2.144;20,16;19.500;219,99;0;0,11;Cliente 276;24;M;diogo-barbosa
+8682912;Sinister Order;13/06/2025 14:46;LigaSegura;Enviado;1.400;20,16;6.500;110;0;0;Cliente 277;27;M;Sonches
+8677420;Release Special Booster 2.5;12/06/2025 15:45;PagSeguro AtÃ© 3x Sem Juros;Enviado;2.209;13,2;13.600;5,5;0;0;Cliente 278;27;M;hendrewop
+8675810;Cyber Eden;12/06/2025 11:27;PagSeguro AtÃ© 3x Sem Juros;Enviado;1.935;22,28;16.498;270,86;0;13,54;Cliente 279;28;M;Magodaluz
+8668070;World Convergence;11/06/2025 00:34;PIX;Enviado; -   ;15,56;350;87,82;18;4,39;Cliente 280;19;M;Tsuki_
+8667199;World Convergence;10/06/2025 21:44;PagSeguro AtÃ© 3x Sem Juros;Enviado;1.400;13,2;14.000;65;0;0;Cliente 281;20;F;Hereticz
+8663867;Release Special Booster 2.0;10/06/2025 14:46;PIX;Enviado; -   ;26,38;1.149;25,67;57;1,28;Cliente 282;20;M;hineyoi
+8662755;Release Special Booster 2.5;10/06/2025 12:14;PIX;Enviado; -   ;13,2;19.000;35;95;1,75;Cliente 283;21;M;murasabiara
+8661047;Hackers' Slumber;10/06/2025 00:16;PIX;Enviado; -   ;13,2;1.150;14,5;58;0;Cliente 284;22;M;kannom
+8659393;Release Special Booster 2.5;09/06/2025 19:08;PagSeguro AtÃ© 3x Sem Juros;Enviado;2.809;15,5;20.900;162,25;0;8,11;Cliente 285;22;M;Eduardofp
+8658175;World Convergence;09/06/2025 16:01;PIX;Enviado; -   ;26,38;500;70,48;25;3,52;Cliente 286;22;M;SenHirano
+8657824;Sinister Order;09/06/2025 15:15;PagSeguro AtÃ© 3x Sem Juros;Enviado;1.935;13,2;24.000;228,5;0;11,43;Cliente 287;23;M;Goldenshine
+8657678;Cyber Eden;09/06/2025 14:55;PIX;Enviado;3.722;22,91;50;386,65;3;19,33;Cliente 288;26;F;Icarop
+8657207;Hackers' Slumber;09/06/2025 13:52;PIX;Enviado; -   ;31,52;9.500;144,98;475;7,25;Cliente 289;18;M;MyrmeleoLover
+8657203;Release Special Booster 2.5;09/06/2025 13:51;PIX;Enviado;1.400;13,2;3.500;143,72;175;0;Cliente 290;26;M;Bobm
+8657189;World Convergence;09/06/2025 13:49;PagSeguro AtÃ© 3x Sem Juros;Enviado;1.652; -   ;15.995;7,5;0;0;Cliente 291;26;M;murasabiara
+8657178;Cyber Eden;09/06/2025 13:48;PIX;Enviado;1.400;31,52;18.000;264,96;9;13,25;Cliente 292;18;M;mycon11
+8657158;Cyber Eden;09/06/2025 13:45;PIX;Enviado;1.935;18,2;6.510;307,96;326;0;Cliente 293;18;M;KonaLUCKY
+8657126;Cyber Eden;09/06/2025 13:40;PIX;"Retirado no Balc&atilde;o"; -   ; -   ;1.325;4;66;0;Cliente 294;19;M;Huntterr00
+8657095;Release Special Booster 2.0;09/06/2025 13:36;PIX;Enviado; -   ;33,21;6.500;145,25;325;0;Cliente 295;25;F;hineyoi
+8657068;Release Special Booster 2.0;09/06/2025 13:32;PIX;Enviado;3.722; -   ;11.600;59,98;58;0;Cliente 296;33;M;hineyoi
+8657066;Release Special Booster 2.5;09/06/2025 13:32;PIX;Enviado; -   ;24,01;35.000;64;175;0,32;Cliente 297;29;M;Dragleik
+8657064;Cyber Eden;09/06/2025 13:31;LigaSegura;Enviado;1.400; -   ;7.500;2;0;0,01;Cliente 298;18;M;GuiDLZ
+8657058;Hackers' Slumber;09/06/2025 13:30;PIX;Cancelado;1.935; -   ;10.000;99,48;5;4,97;Cliente 299;18;M;sabado
+8657053;Hackers' Slumber;09/06/2025 13:29;PIX;Enviado; -   ; -   ;7.500;2;375;0,01;Cliente 300;18;M;guinreds@gmail.com
+8657046;World Convergence;09/06/2025 13:28;PIX;Cancelado;1.935;36,99;11.600;465,23;58;23,26;Cliente 301;18;M;sabado
+8657034;Release Special Booster 2.0;09/06/2025 13:28;PIX;Enviado; -   ; -   ;13.000;78;65;0,39;Cliente 302;23;F;Dragleik
+8657029;Cyber Eden;09/06/2025 13:27;PIX;Enviado;2.992; -   ;56.997;79,96;285;0,04;Cliente 303;23;M;Dragleik
+8655432;Release Special Booster 2.5;09/06/2025 08:37;LigaSegura;Enviado;1.548;13,2;15.000;45;0;0;Cliente 304;21;M;MFranz
+8640000;Release Special Booster 2.5;06/06/2025 19:07;PIX;"Retirado no Balc&atilde;o"; -   ;18,2;680;57,48;34;2,87;Cliente 305;25;M;LowGH
+8635982;World Convergence;06/06/2025 11:37;Mercado Pago;"Retirado no Balc&atilde;o"; -   ;25,94;3.018;231,96;0;0;Cliente 306;24;M;JNomoto
+8578215;Cyber Eden;27/05/2025 15:11;PagSeguro AtÃ© 3x Sem Juros;Enviado; -   ; -   ;10.000;57,98;0;0,29;Cliente 307;27;M;Magodaluz
+8578078;Sinister Order;27/05/2025 14:51;PIX;Enviado; -   ;20,16;475;52;24;0;Cliente 308;27;M;BryanBelphegor
+8577465;Release Special Booster 2.5;27/05/2025 13:00;PagSeguro AtÃ© 3x Sem Juros;"Retirado no Balc&atilde;o"; -   ;15,56;26.000;290;0;0;Cliente 309;28;F;jailsonsl
+8577246;Release Special Booster 2.5;27/05/2025 12:16;PIX;Enviado;1.935;13,2;10.000;219,96;5;0;Cliente 310;19;M;sephimax
+8558781;Hackers' Slumber;23/05/2025 15:35;LigaSegura;Cancelado;1.652;25,25;500;124,71;0;6,24;Cliente 311;20;M;Elaine09
+8536890;Sinister Order;19/05/2025 17:58;LigaSegura;Enviado;1.548;13,2;13.000;307,49;0;15,37;Cliente 312;20;M;Trotador
+8515613;Release Special Booster 2.5;15/05/2025 19:44;PagSeguro AtÃ© 3x Sem Juros;Enviado; -   ;18,2;1.800;132,96;0;6,65;Cliente 313;21;M;Magodaluz
+8501280;World Convergence;13/05/2025 14:12;LigaSegura;Enviado;1.400;13,2;6.500;215,92;0;0;Cliente 314;22;M;abvet_dot
+8493960;World Convergence;12/05/2025 09:36;LigaSegura;Enviado;1.652;13,2;3.500;200;0;0,1;Cliente 315;22;M;KuroKenshi
+8488653;Release Special Booster 2.5;10/05/2025 20:09;LigaSegura;Enviado;1.646;23,6;31.399;100,96;942;5,05;Cliente 316;22;F;AllVasconcelos8
+8460456;Release Special Booster 2.5;06/05/2025 19:55;LigaSegura;Enviado;2.458;15,56;9.797;19,45;0;0;Cliente 317;23;M;Pablopoke4
+8457704;World Convergence;06/05/2025 13:58;PagSeguro AtÃ© 3x Sem Juros;Cancelado;1.371;13,2;6.049;75;0;0;Cliente 318;26;M;Adriano182539
+8448873;Sinister Order;04/05/2025 20:33;PIX;"Retirado no Balc&atilde;o"; -   ;13,2;633;8;32;0;Cliente 319;18;M;fpassos
+8441783;World Convergence;03/05/2025 13:13;LigaSegura;Enviado;2.161;18,2;1.450;21;0;0;Cliente 320;26;M;Destruidor2
+8432821;Hackers' Slumber;01/05/2025 22:13;PagSeguro AtÃ© 3x Sem Juros;Enviado; -   ;13,2;3.210;9,7;0;0;Cliente 321;26;M;Magodaluz
+8426550;World Convergence;30/04/2025 18:47;LigaSegura;Enviado;1.516; -   ;13.000;105,9;0;0,53;Cliente 322;18;M;VBernusi
+8424458;Hackers' Slumber;30/04/2025 13:55;LigaSegura;Enviado;1.618; -   ;10.000;28;0;0,14;Cliente 323;19;F;Ruv_moon
+8417257;Cyber Eden;29/04/2025 08:33;PIX;Enviado;1.371;18,2;250.000;39,35;125;0;Cliente 324;25;M;Agnaz
+8415635;Release Special Booster 2.5;28/04/2025 19:51;PIX;Cancelado; -   ;22,28;5.999;391,5;3;19,58;Cliente 325;33;M;KaiserLuc
+8415632;Cyber Eden;28/04/2025 19:50;PIX;Cancelado;2.320;13,2;14.173;159,1;709;0;Cliente 326;29;M;KaiserLuc
+8411449;Cyber Eden;27/04/2025 22:19;LigaSegura;Enviado;1.371;13,2;7.200;5;0;0;Cliente 327;18;M;Vaskes
+8407492;World Convergence;26/04/2025 21:55;Mercado Pago;Cancelado;1.516;18,2;54.000;40,8;0;2,04;Cliente 328;18;M;hcrizzo
+8390904;Hackers' Slumber;24/04/2025 00:25;PIX;Enviado;1.618; -   ;2.500;112,1;125;5,61;Cliente 329;18;M;PRUP
+8383607;Cyber Eden;22/04/2025 18:35;LigaSegura;Enviado;1.371;13,2;7.000;240;0;0;Cliente 330;18;F;Kasin
+8376408;Cyber Eden;21/04/2025 14:51;PagSeguro AtÃ© 3x Sem Juros;Enviado; -   ;15,56;18.000;34,7;0;1,74;Cliente 331;23;M;CrazztBoy
+8372289;World Convergence;20/04/2025 14:36;PIX;Enviado;1.371;23,6;4.350;140;218;0;Cliente 332;23;M;thiagolrios
+8369029;Sinister Order;19/04/2025 16:45;PagSeguro AtÃ© 3x Sem Juros;Enviado;2.458;13,2;18.000;31,5;0;0;Cliente 333;21;M;CrazztBoy
+8344626;World Convergence;15/04/2025 16:16;PagSeguro AtÃ© 3x Sem Juros;Cancelado;1.371;34,9;18.000;124;0;0;Cliente 334;25;M;DarkOmega931
+8341085;Cyber Eden;14/04/2025 23:20;PIX;Enviado;3.639;13,2;1.750;72,85;88;3,64;Cliente 335;24;M;Naice
+8340763;Sinister Order;14/04/2025 22:11;LigaSegura;Enviado; -   ;13,2;144;30;0;0;Cliente 336;27;M;Clerisson
+8340437;Sinister Order;14/04/2025 21:23;LigaSegura;Enviado;2.320;18,2;6.089;53;0;0;Cliente 337;27;F;Clerisson
+8339965;World Convergence;14/04/2025 19:37;PIX;"Retirado no Balc&atilde;o"; -   ;13,2;17.200;24;86;0,12;Cliente 338;28;M;fpassos
+8333813;Hackers' Slumber;13/04/2025 18:06;PIX;Cancelado;1.516;13,2;36.000;60;18;0;Cliente 339;19;M;Agnaz
+8323982;World Convergence;11/04/2025 23:21;LigaSegura Integrada;Enviado;3.856;13,2;18.000;11,7;0;0,59;Cliente 340;20;M;Felipe797493
+8323981;Cyber Eden;11/04/2025 23:20;PIX;Cancelado;3.929;25,25;72.000;97,4;36;0;Cliente 341;20;M;Kyreon
+8318248;Hackers' Slumber;11/04/2025 10:00;PIX;Enviado;1.294;13,2;32.890;16;1645;0;Cliente 342;21;M;odoraciru
+8315363;Release Special Booster 2.5;10/04/2025 18:57;LigaSegura Integrada;Cancelado;1.781;17,3;12.796;33,25;0;0;Cliente 343;22;M;Rurinama
+8310101;World Convergence;09/04/2025 23:30;LigaSegura Integrada;Cancelado;2.470; -   ;36.000;46,8;0;0;Cliente 344;22;F;Joao783540
+8309427;Release Special Booster 2.0;09/04/2025 21:36;PIX;Enviado;1.294;17,3;8.519;22,25;426;0;Cliente 345;22;M;kannom
+8309228;Release Special Booster 2.5;09/04/2025 20:59;LigaSegura Integrada;Enviado;3.086; -   ;66.600;44,99;0;0;Cliente 346;23;M;arielchiquetti
+8309187;Hackers' Slumber;09/04/2025 20:52;LigaSegura Integrada;Cancelado;1.294;14,81;6.500;40;0;0;Cliente 347;26;M;DarkOmega931
+8309159;Cyber Eden;09/04/2025 20:47;LigaSegura Integrada;Cancelado;3.086;25,03;66.600;175,97;0;0,88;Cliente 348;18;M;arielchiquetti
+8306852;World Convergence;09/04/2025 15:46;LigaSegura Integrada;Enviado;8.568;33,09;72.000;55;0;0;Cliente 349;26;M;kuelhoh
+8292200;Cyber Eden;07/04/2025 11:16;PIX;Enviado;2.525;12,58;13.994;70;7;0;Cliente 350;26;M;RayRM
+8292155;Cyber Eden;07/04/2025 11:07;PIX;Enviado;1.550; -   ;15.225;95,98;761;0;Cliente 351;18;F;Knuy
+8290742;Release Special Booster 2.5;06/04/2025 23:47;LigaSegura Integrada;"Retirado no Balc&atilde;o"; -   ; -   ;3.875;161,96;0;0,81;Cliente 352;19;M;Hooligaang
+8275439;Hackers' Slumber;04/04/2025 17:41;LigaSegura;"Retirado no Balc&atilde;o"; -   ;12,58;100;684,99;0;0;Cliente 353;25;M;fpassos
+8274646;Release Special Booster 2.5;04/04/2025 16:10;PIX;Enviado;2.016;12,58;21.999;70;11;0,35;Cliente 354;33;M;dartalian01
+8273228;Release Special Booster 2.5;04/04/2025 13:18;LigaSegura Integrada;Cancelado;2.016;33,09;11.000;482;0;0;Cliente 355;29;M;dartalian01
+8268419;Hackers' Slumber;03/04/2025 17:49;LigaSegura;Enviado;1.320;21,16;550;169;0;8,45;Cliente 356;18;M;XanddeHF
+8266019;Hackers' Slumber;03/04/2025 11:45;PIX;Cancelado;2.228; -   ;27.086;504,04;1354;2,52;Cliente 357;18;M;KaiserLuc
+8265776;Cyber Eden;03/04/2025 11:09;PIX;Enviado;1.556;22,41;8.782;1463,95;439;7,32;Cliente 358;18;F;JhowBB
+8265434;Release Special Booster 2.5;03/04/2025 10:07;LigaSegura;Enviado;1.320;25,03;6.500;147;0;7,35;Cliente 359;18;M;GodoyDoido
+8263787;Cyber Eden;02/04/2025 22:02;PIX;Enviado;2.638;14,81;2.567;364,23;128;18,21;Cliente 360;23;M;Calatriel
+8262293;Cyber Eden;02/04/2025 18:09;PIX;Cancelado;1.320;12,58;3.500;55,2;175;0;Cliente 361;23;M;KumaSan
+8262246;Cyber Eden;02/04/2025 18:04;LigaSegura;Enviado;1.320; -   ;1.450;141,6;0;0;Cliente 362;21;M;Warvikingr
+8262197;Cyber Eden;02/04/2025 17:59;PIX;Cancelado;1.550; -   ;16.225;22,3;811;1,12;Cliente 363;25;M;Knuy
+8261934;Hackers' Slumber;02/04/2025 17:26;PIX;Enviado;2.638; -   ;7.048;15,1;352;0,76;Cliente 364;24;M;Eduardofp
+8261850;Release Special Booster 2.0;02/04/2025 17:16;PIX;Enviado;1.320; -   ;22.850;4;1143;0,02;Cliente 365;27;F;Luckychan
+8260767;Hackers' Slumber;02/04/2025 14:50;PIX;Enviado;2.291; -   ;38.665;8;1933;0,04;Cliente 366;27;M;JonasFSC
+8260235;Release Special Booster 2.5;02/04/2025 13:34;PIX;Cancelado;3.152; -   ;14.498;4;725;0,02;Cliente 367;28;M;BelmontD
+8259937;Release Special Booster 2.5;02/04/2025 12:42;LigaSegura;Cancelado;1.320; -   ;14.372;11;0;0,55;Cliente 368;19;M;GuiOliSan
+8259006;Release Special Booster 2.5;02/04/2025 09:52;LigaSegura Integrada;"Retirado no Balc&atilde;o"; -   ; -   ;750;28;0;0;Cliente 369;20;M;Hooligaang
+8258534;World Convergence;02/04/2025 04:25;PIX;Cancelado;3.152;33,09;26.496;453,5;1325;0;Cliente 370;20;M;BelmontD
+8258531;Cyber Eden;02/04/2025 04:20;LigaSegura Integrada;Enviado;1.820;19,15;30.796;214,99;0;0;Cliente 371;21;M;Magodaluz
+8258349;Release Special Booster 2.5;02/04/2025 01:33;Mercado Pago;Enviado; -   ; -   ;400;6;0;0,03;Cliente 372;22;F;skyred11
+8258047;Sinister Order;01/04/2025 23:53;LigaSegura Integrada;Enviado;3.321;45,61;14.525;144,99;0;0;Cliente 373;22;M;solly
+8257978;Cyber Eden;01/04/2025 23:33;LigaSegura Integrada;"Retirado no Balc&atilde;o"; -   ;21,16;5.998;340;0;0;Cliente 374;22;M;Hooligaang
+8257895;Release Special Booster 2.5;01/04/2025 23:09;PIX;"Retirado no Balc&atilde;o";2.401;25,03;6.400;142,95;32;7,15;Cliente 375;23;M;dnmyuri@
+8257722;World Convergence;01/04/2025 22:31;PIX;"Retirado no Balc&atilde;o"; -   ;12,58;200;169,99;1;0;Cliente 376;26;M;LowGH
+8257711;Hackers' Slumber;01/04/2025 22:29;PIX;Enviado; -   ;12,58;9.948;70;497;0,35;Cliente 377;18;M;neto_hb
+8257647;World Convergence;01/04/2025 22:19;PIX;"Retirado no Balc&atilde;o"; -   ; -   ;200;80,5;1;4,03;Cliente 378;26;M;LowGH
+8257528;Release Special Booster 2.5;01/04/2025 22:03;PIX;Enviado;3.699;17,3;46.523;276,96;2326;13,85;Cliente 379;26;F;neto_hb
+8257516;World Convergence;01/04/2025 22:00;PIX;"Retirado no Balc&atilde;o"; -   ;23,97;7.800;430;39;0;Cliente 380;18;M;LowGH
+8257496;Sinister Order;01/04/2025 21:57;PIX;Cancelado; -   ; -   ;7.996;2;4;0,01;Cliente 381;19;M;Seijih
+8257450;Release Special Booster 2.5;01/04/2025 21:49;Mercado Pago;Enviado;1.320;12,58;4.500;23,6;0;1,18;Cliente 382;25;M;BryanBelphegor
+8257442;Release Special Booster 2.0;01/04/2025 21:49;PIX;Enviado;1.820; -   ;5.748;130;287;0,65;Cliente 383;33;M;Icarop
+8257430;Release Special Booster 2.5;01/04/2025 21:47;LigaSegura Integrada;Enviado;2.594;17,3;23.196;11,78;0;0;Cliente 384;29;M;skyred11
+8257419;Release Special Booster 2.5;01/04/2025 21:45;PIX;Enviado; -   ;17,3;5.798;350;29;1,75;Cliente 385;18;M;guinreds@gmail.com
+8257410;Release Special Booster 2.5;01/04/2025 21:44;LigaSegura Integrada;Enviado;2.016; -   ;5.200;90;0;0;Cliente 386;18;F;pedrobordin00
+8257370;Sinister Order;01/04/2025 21:36;LigaSegura Integrada;Enviado;1.556; -   ;29.000;150;0;0,75;Cliente 387;18;M;MyrmeleoLover
+8257355;Sinister Order;01/04/2025 21:33;LigaSegura Integrada;Enviado;1.320; -   ;21.996;100;0;0,05;Cliente 388;18;M;alocairo
+8257235;Sinister Order;01/04/2025 21:20;PIX;Cancelado;2.525;17,3;12.471;420,8;624;21,04;Cliente 389;23;M;CaptainUseless
+8257236;Hackers' Slumber;01/04/2025 21:20;PIX;Enviado;1.320;17,3;30.749;109,2;1537;5,46;Cliente 390;23;M;thiago_giov@
+8257220;Release Special Booster 2.5;01/04/2025 21:17;PIX;Enviado;1.820;12,58;13.296;1,25;665;0;Cliente 391;21;M;LinkedKiko
+8257201;Cyber Eden;01/04/2025 21:13;LigaSegura;Enviado;1.320; -   ;21.592;69,98;0;0;Cliente 392;25;M;SiegRo
+8257153;Sinister Order;01/04/2025 21:02;PIX;Enviado;1.320; -   ;20.000;71,5;10;3,58;Cliente 393;24;F;guinreds@gmail.com
+8257138;Cyber Eden;01/04/2025 20:59;PIX;Enviado;2.360;13,89;10.096;140;505;0;Cliente 394;27;M;SenHirano
+8254548;Cyber Eden;01/04/2025 15:00;LigaSegura;Enviado;1.556; -   ;1.945;18,9;0;0;Cliente 395;27;M;Hadry
+8242785;Sinister Order;30/03/2025 17:22;LigaSegura Integrada;Enviado;1.320;17,3;7.500;39,92;0;0;Cliente 396;28;M;Hooligaang
+8227102;Release Special Booster 2.5;28/03/2025 01:29;LigaSegura Integrada;Enviado;1.320; -   ;800;81;0;4,05;Cliente 397;19;M;thiagolrios
+8220383;Sinister Order;26/03/2025 20:50;LigaSegura;Enviado;1.820;27,91;2.100;169,01;0;8,45;Cliente 398;20;M;NoxShadow
+8209204;Sinister Order;24/03/2025 20:31;LigaSegura;Enviado;1.320;17,3;970;146,88;0;0;Cliente 399;20;M;SiegRo
+8202953;Release Special Booster 2.5;23/03/2025 16:07;PIX;"Retirado no Balc&atilde;o"; -   ; -   ;10.590;2,1;53;0,11;Cliente 400;21;F;Crimberg
+8202941;World Convergence;23/03/2025 16:03;PIX;Enviado; -   ; -   ;2.800;2,8;14;0,14;Cliente 401;22;M;oketratrue
+8196249;Release Special Booster 2.0;22/03/2025 11:20;LigaSegura Integrada;Enviado;1.820; -   ;3.935;150,4;0;0;Cliente 402;22;M;oketratrue
+8190349;Cyber Eden;21/03/2025 11:06;PIX;Enviado;2.228;17,93;39.150;110,92;1958;0;Cliente 403;22;M;Ericke
+8189915;Cyber Eden;21/03/2025 09:39;LigaSegura;Enviado;1.320;29,52;15.910;142,9;0;0;Cliente 404;23;M;Phones42
+8189904;World Convergence;21/03/2025 09:37;LigaSegura;Cancelado;1.320;17,3;500;75,16;0;0;Cliente 405;26;M;Borrelsword
+8186699;Cyber Eden;20/03/2025 17:53;PIX;Enviado;1.820;17,3;4.080;388;204;1,94;Cliente 406;18;M;TrevorDk
+8183742;Release Special Booster 2.5;20/03/2025 10:11;PIX;"Retirado no Balc&atilde;o"; -   ;19,15;11.210;165,7;561;0;Cliente 407;26;F;Huntterr00
+8171749;Release Special Booster 2.5;18/03/2025 10:20;LigaSegura Integrada;Enviado;1.320;21,16;24.000;150;0;0,75;Cliente 408;26;M;jack_akai@hotmail.com
+8165123;World Convergence;16/03/2025 23:04;PIX;Enviado;1.556;12,58;3.470;159,1;174;0;Cliente 409;18;M;DMEWTWO
+8161391;World Convergence;16/03/2025 02:41;LigaSegura;Enviado;2.360;17,3;14.000;72,8;0;0;Cliente 410;19;M;katsura
+8161191;Sinister Order;16/03/2025 00:44;LigaSegura;Enviado;1.320;25,03;3.150;172,8;0;0;Cliente 411;25;M;punkcobain1@
+8160987;World Convergence;15/03/2025 23:37;LigaSegura;Enviado;3.490; -   ;12.400;546;0;0;Cliente 412;33;M;tuimgomes
+8160871;Cyber Eden;15/03/2025 23:05;PIX;Enviado;1.320;26,02;7.285;18;364;0;Cliente 413;29;M;vhshimizu
+8160736;Sinister Order;15/03/2025 22:26;Mercado Pago;Enviado;1.320;14,81;3.000;104,89;0;0;Cliente 414;18;F;Hooligaang
+8156532;Hackers' Slumber;15/03/2025 11:18;LigaSegura Integrada;Enviado;1.820; -   ;5.300;264,87;0;13,24;Cliente 415;18;M;Dalmata
+8151461;Cyber Eden;14/03/2025 14:20;PIX;Enviado;1.320;12,58;2.400;59,5;12;2,98;Cliente 416;18;M;marcos.fsantos7@live.com
+8141267;Release Special Booster 2.5;12/03/2025 18:32;LigaSegura Integrada;Enviado;1.320;25,03;6.000;84,2;0;0;Cliente 417;18;M;Caveira666
+8132435;Cyber Eden;11/03/2025 10:18;PIX;Enviado;1.320; -   ;1.170;4,65;59;0,23;Cliente 418;23;M;eeskelsen90
+8131343;Sinister Order;10/03/2025 23:48;LigaSegura;Enviado;2.525;17,3;9.740;40,2;0;0;Cliente 419;23;M;DigiSoul
+8130270;Cyber Eden;10/03/2025 20:39;LigaSegura;Enviado;1.320; -   ;1.600;35,85;0;1,79;Cliente 420;21;M;monts343
+8127243;Sinister Order;10/03/2025 11:10;Mercado Pago;Enviado;1.730;33,09;3.325;75,9;0;0;Cliente 421;25;F;oketratrue
+8126519;Release Special Booster 2.5;10/03/2025 07:19;LigaSegura Integrada;Enviado; -   ;29,52;4.680;50;0;0;Cliente 422;24;M;JNomoto
+8126115;Release Special Booster 2.5;10/03/2025 00:18;LigaSegura;Enviado;1.730;21,16;2.225;145,6;0;0;Cliente 423;27;M;JoaoPedroFreireBernardes
+8124703;Cyber Eden;09/03/2025 18:34;LigaSegura Integrada;"Retirado no Balc&atilde;o"; -   ; -   ;4.499;18;0;0,09;Cliente 424;27;M;XCrossWAR
+8124622;Release Special Booster 2.5;09/03/2025 18:16;LigaSegura;Enviado;1.481;21,16;4.000;100,97;0;5,05;Cliente 425;28;M;Toshi008
+8124604;Release Special Booster 2.0;09/03/2025 18:12;PIX;Enviado;2.503;14,81;17.597;85,53;88;0;Cliente 426;19;M;haunterdark
+8122499;Sinister Order;09/03/2025 11:12;LigaSegura;Enviado;3.309; -   ;5.500;71,9;0;0,36;Cliente 427;20;M;Leo-Farias
+8117684;Cyber Eden;08/03/2025 13:08;LigaSegura;Enviado;1.258;33,09;7.000;584,6;0;29,23;Cliente 428;20;F;lvkss
+8116400;Cyber Eden;08/03/2025 09:57;LigaSegura Integrada;Enviado; -   ; -   ;9.598;2,4;0;0,12;Cliente 429;21;M;JNomoto
+8114125;Cyber Eden;07/03/2025 19:49;PIX;"Retirado no Balc&atilde;o"; -   ;12,58;16.196;64,6;81;3,23;Cliente 430;22;M;Crimberg
+8112002;Cyber Eden;07/03/2025 15:44;LigaSegura Integrada;Enviado;1.258; -   ;68.499;87,8;0;0;Cliente 431;22;M;JNomoto
+8111632;Cyber Eden;07/03/2025 14:59;PIX;Enviado;1.258;12,58;7.000;152,9;35;0;Cliente 432;22;M;Mathkoi
+8108914;Cyber Eden;07/03/2025 02:22;Mercado Pago;Enviado;3.309;12,58;48.200;201,6;0;0;Cliente 433;23;M;Blacksmith2v
+8105905;Release Special Booster 2.5;06/03/2025 17:28;PIX;Enviado;2.116;19,15;16.900;131,4;845;6,57;Cliente 434;26;M;Ericke
+8104231;Release Special Booster 2.5;06/03/2025 13:48;PIX;"Retirado no Balc&atilde;o"; -   ;23,97;50.404;160,1;252;0;Cliente 435;18;F;Daniel880011
+8103966;Cyber Eden;06/03/2025 13:12;PIX;Enviado;2.241;12,58;146.395;4,2;732;0,21;Cliente 436;26;M;Rivero
+8103418;Sinister Order;06/03/2025 11:40;PIX;Enviado;2.503;19,72;14.700;7,6;735;0;Cliente 437;26;M;Eduardofp
+8103262;Cyber Eden;06/03/2025 11:13;PIX;Enviado;1.481;22,41;36.423;54;1821;0;Cliente 438;18;M;murasabiara
+8102150;Sinister Order;06/03/2025 01:00;LigaSegura;Enviado;1.258;12,58;5.520;152,9;0;0;Cliente 439;18;M;Gredman
+8101742;Sinister Order;05/03/2025 23:10;Mercado Pago;"Retirado no Balc&atilde;o"; -   ;12,58;14.160;65,55;0;3,28;Cliente 440;18;M;shimura1
+8101360;Release Special Booster 2.0;05/03/2025 22:04;PIX;Enviado; -   ;17,3;2.230;41,5;112;0;Cliente 441;23;M;jocieldantas
+8098869;Hackers' Slumber;05/03/2025 15:46;PIX;Enviado; -   ;12,58;1.510;153,1;76;0;Cliente 442;23;F;jocieldantas
+8098778;Hackers' Slumber;05/03/2025 15:32;PIX;Enviado; -   ;21,16;400;12,7;2;0;Cliente 443;21;M;jocieldantas
+8098586;Hackers' Slumber;05/03/2025 15:03;PIX;Enviado; -   ; -   ;800;91,6;4;4,58;Cliente 444;25;M;jocieldantas
+8097477;Sinister Order;05/03/2025 12:03;PIX;Enviado; -   ; -   ;400;152,4;2;7,62;Cliente 445;24;M;jocieldantas
+8097268;Cyber Eden;05/03/2025 11:21;PIX;Enviado; -   ;21,16;1.100;20,2;55;0;Cliente 446;27;M;jocieldantas
+8096645;Sinister Order;05/03/2025 07:50;Mercado Pago;Enviado; -   ; -   ;2.800;2,25;0;0,11;Cliente 447;27;M;vhuebes
+8096296;Sinister Order;05/03/2025 00:42;LigaSegura Integrada;Enviado;3.309;12,58;45.350;449,2;0;0;Cliente 448;28;M;Lerizard
+8095911;Sinister Order;04/03/2025 22:23;LigaSegura;Enviado;1.915;12,58;21.499;26,2;0;0;Cliente 449;19;F;GostosoDmaiss
+8092384;Cyber Eden;04/03/2025 07:58;PIX;Enviado; -   ;17,3;600;78,5;3;0;Cliente 450;20;M;jocieldantas
+8090828;Release Special Booster 2.0;03/03/2025 17:44;LigaSegura;Enviado;4.561;34,41;14.499;650,45;0;32,52;Cliente 451;20;M;KristoferBW
+8090354;Release Special Booster 2.5;03/03/2025 16:02;LigaSegura;Enviado;2.116;22,41;34.000;164,2;0;8,21;Cliente 452;21;M;park-yoonhee
+8089063;Hackers' Slumber;03/03/2025 11:15;PIX;Enviado;2.503;25,03;14.295;65,8;715;0;Cliente 453;22;M;arthur-guedes
+8088783;Sinister Order;03/03/2025 10:12;LigaSegura Integrada;Enviado;1.258;12,58;16.999;45;0;0;Cliente 454;22;M;JNomoto
+8085922;Release Special Booster 2.5;02/03/2025 12:57;PIX;Cancelado;1.258;17,3;7.000;120,4;35;0;Cliente 455;22;M;Mathkoi
+8085818;Cyber Eden;02/03/2025 12:19;PIX;Enviado; -   ;12,58;8.050;347,18;403;0;Cliente 456;23;F;mycon11
+8084380;Cyber Eden;01/03/2025 20:47;PIX;Enviado;1.730;22,41;27.696;154,2;1385;0;Cliente 457;26;M;MADARABR15
+8082209;World Convergence;01/03/2025 14:22;LigaSegura;Enviado;2.397;17,3;43.000;31,38;0;1,57;Cliente 458;18;M;mayconbraz
+8076908;World Convergence;28/02/2025 15:02;PIX;Enviado; -   ;21,16;200;39,99;1;0;Cliente 459;26;M;SamahAustun
+8076818;Release Special Booster 2.5;28/02/2025 14:48;PIX;Enviado;1.258;17,3;2.360;48,17;118;0;Cliente 460;26;M;SamahAustun
+8070389;Hackers' Slumber;27/02/2025 12:21;PIX;"Retirado no Balc&atilde;o"; -   ;17,3;13.000;113,89;65;5,69;Cliente 461;18;M;Huntterr00
+8068199;Sinister Order;26/02/2025 21:40;LigaSegura;Enviado;1.730;21,16;1.178;80,77;0;0;Cliente 462;19;M;tguareschi
+8064710;Sinister Order;26/02/2025 12:24;PIX;Enviado;1.730; -   ;35.000;32;175;0,16;Cliente 463;25;F;Rata39
+8064561;Cyber Eden;26/02/2025 11:54;LigaSegura Integrada;Enviado; -   ;12,58;9.000;350;0;0;Cliente 464;33;M;Magodaluz
+8064551;Cyber Eden;26/02/2025 11:52;PIX;Enviado; -   ; -   ;15.000;11,6;75;0,58;Cliente 465;29;M;mycon11
+8062479;Cyber Eden;25/02/2025 21:28;PIX;"Retirado no Balc&atilde;o"; -   ;12,58;10.000;133,99;5;0;Cliente 466;18;M;Huntterr00
+8055501;World Convergence;24/02/2025 16:52;PIX;Cancelado;1.730; -   ;42.080;49,98;2104;0,25;Cliente 467;18;M;Guillermelima
+8053424;Cyber Eden;24/02/2025 10:11;PIX;Enviado;1.730;12,58;10.920;350;546;0;Cliente 468;18;M;SKRick
+8048039;Cyber Eden;22/02/2025 21:21;LigaSegura;Enviado;1.258;33,09;125;45,6;0;0;Cliente 469;18;M;Leonardo864232
+8046439;Cyber Eden;22/02/2025 16:11;LigaSegura Integrada;Enviado; -   ;14,81;6.998;69,57;0;3,48;Cliente 470;23;F;Alison0206
+8042270;Release Special Booster 2.5;21/02/2025 21:11;PIX;Cancelado; -   ; -   ;7.150;236,99;358;11,85;Cliente 471;23;M;Crimberg
+8041495;Cyber Eden;21/02/2025 19:00;LigaSegura;Enviado;1.389; -   ;14.000;241,99;0;0;Cliente 472;21;M;EduardoFeliti
+8037930;Release Special Booster 2.5;21/02/2025 10:04;LigaSegura Integrada;"Retirado no Balc&atilde;o"; -   ;12,58;1.890;85;0;0;Cliente 473;25;M;Mashiro_Iro
+8031323;Release Special Booster 2.5;19/02/2025 23:41;LigaSegura;Enviado;1.730; -   ;3.992;20;0;0,01;Cliente 474;24;M;JonCandido
+8028025;Cyber Eden;19/02/2025 14:13;PIX;"Retirado no Balc&atilde;o"; -   ;25,03;8.100;599,96;405;0;Cliente 475;27;M;Crimberg
+8020423;Cyber Eden;18/02/2025 00:52;PIX;Enviado;2.791;21,16;16.901;131,56;845;6,58;Cliente 476;27;M;Helvets
+8020358;Release Special Booster 2.5;18/02/2025 00:24;LigaSegura;Enviado;1.730; -   ;14.688;11,6;0;0,58;Cliente 477;28;F;gordasso
+8019202;World Convergence;17/02/2025 19:32;PIX;Enviado; -   ; -   ;210;39,98;11;0,02;Cliente 478;19;M;mycon11
+8016506;Cyber Eden;17/02/2025 11:06;PIX;Enviado; -   ; -   ;280;130,36;14;6,52;Cliente 479;20;M;Alison0206
+8016475;Sinister Order;17/02/2025 11:02;LigaSegura Integrada;Enviado; -   ;14,81;15.040;64;0;0,32;Cliente 480;20;M;Alison0206
+8016277;Sinister Order;17/02/2025 10:17;LigaSegura Integrada;Cancelado;1.793; -   ;11.092;62;0;0,31;Cliente 481;21;M;skyred11
+8015932;Cyber Eden;17/02/2025 08:38;LigaSegura;Cancelado;2.952; -   ;14.290;220;0;0,11;Cliente 482;22;M;solly
+8015720;Sinister Order;17/02/2025 04:26;LigaSegura Integrada;Enviado;1.730;17,3;7.516;49,97;0;0;Cliente 483;22;M;Magodaluz
+8015637;Cyber Eden;17/02/2025 02:37;PIX;Cancelado;1.730;14,81;38.800;135,33;194;6,77;Cliente 484;22;F;Guillermelima
+8014460;Hackers' Slumber;16/02/2025 20:08;LigaSegura;Enviado;1.915; -   ;16.570;54,56;0;2,73;Cliente 485;23;M;GostosoDmaiss
+8013169;Cyber Eden;16/02/2025 15:24;PIX;Cancelado;2.116;25,61;15.000;71,01;75;3,55;Cliente 486;26;M;KaiserLuc
+8011705;Cyber Eden;16/02/2025 09:11;LigaSegura;Enviado;1.258;33,87;15.910;140,6;0;0;Cliente 487;18;M;Nezuchan
+8011688;Cyber Eden;16/02/2025 09:03;LigaSegura;Cancelado;1.730;12,85;7.280;70,98;0;0;Cliente 488;26;M;jocieldantas
+8011486;Sinister Order;16/02/2025 04:00;LigaSegura;Enviado;2.503; -   ;17.280;93;0;0;Cliente 489;26;M;ruan.lima00@gmail.com
+8006737;World Convergence;15/02/2025 11:18;LigaSegura Integrada;Enviado; -   ; -   ;54.600;119,96;0;0,06;Cliente 490;18;M;nicenepi
+8006627;Hackers' Slumber;15/02/2025 11:01;LigaSegura Integrada;Enviado;2.602;25,61;1.800;49,98;0;0;Cliente 491;18;F;Sphuleta1
+8005648;Hackers' Slumber;15/02/2025 01:34;LigaSegura;Enviado;1.481;33,87;10.489;668,8;0;33,44;Cliente 492;18;M;MiracleHERO
+8002521;Release Special Booster 2.5;14/02/2025 16:43;PIX;"Retirado no Balc&atilde;o"; -   ; -   ;26.487;31;1324;1,55;Cliente 493;23;M;bielzera1605
+7998121;Cyber Eden;13/02/2025 21:17;PIX;Enviado;1.258; -   ;5.950;600;298;0,3;Cliente 494;23;M;Luisera
+7995643;Sinister Order;13/02/2025 14:59;LigaSegura Integrada;Enviado;2.503;19,58;8.420;155,16;0;7,76;Cliente 495;21;M;Alison0206
+7994077;Hackers' Slumber;13/02/2025 10:24;PIX;"Retirado no Balc&atilde;o"; -   ;0;465;0;23;0;Cliente 496;25;M;Crimberg
+7993752;Cyber Eden;13/02/2025 08:42;Mercado Pago;Enviado;1.730;0;4.020;0;0;0;Cliente 497;24;M;vhuebes
+7989966;Cyber Eden;12/02/2025 15:54;PIX;"Retirado no Balc&atilde;o"; -   ;0;3.585;0;179;0;Cliente 498;27;F;LowGH
+7985437;Release Special Booster 2.0;11/02/2025 20:00;LigaSegura;Enviado;3.309;0;7.590;0;0;0;Cliente 499;27;M;PosseLucas
+7983806;Hackers' Slumber;11/02/2025 16:20;LigaSegura;Enviado;2.952;0;5.000;0;0;0;Cliente 500;28;M;arturtourinho3@
+7982204;Release Special Booster 2.5;11/02/2025 11:50;LigaSegura;Enviado;2.116;0;14.560;0;0;0;Cliente 501;19;M;arturtourinho3@
+7982158;Sinister Order;11/02/2025 11:43;PIX;Enviado; -   ;0;1.800;0;9;0;Cliente 502;20;M;Whitestars
+7981897;Hackers' Slumber;11/02/2025 10:51;PIX;Enviado;2.116;0;10.097;0;505;0;Cliente 503;20;M;Whitestars
+7981658;Sinister Order;11/02/2025 10:05;LigaSegura;Enviado;1.481;0;8.553;0;0;0;Cliente 504;21;M;JonasFSC
+7980122;Cyber Eden;10/02/2025 22:06;PIX;"Retirado no Balc&atilde;o"; -   ;0;7.190;0;36;0;Cliente 505;22;F;Huntterr00
+7979291;Cyber Eden;10/02/2025 19:10;PIX;Cancelado;3.309;0;58.460;0;2923;0;Cliente 506;22;M;Guillermelima
+7976479;Cyber Eden;10/02/2025 11:09;PIX;Cancelado; -   ;0;240;0;12;0;Cliente 507;22;M;Crimberg
+7976069;Hackers' Slumber;10/02/2025 09:47;PIX;Cancelado;1.258;0;6.460;0;323;0;Cliente 508;23;M;mycon11
+7974425;Cyber Eden;09/02/2025 21:08;LigaSegura Integrada;"Retirado no Balc&atilde;o"; -   ;0;8.780;0;0;0;Cliente 509;26;M;Hooligaang
+7973696;Cyber Eden;09/02/2025 18:22;LigaSegura;Enviado;1.258;0;15.290;0;0;0;Cliente 510;18;M;Fenryr000
+7959386;Cyber Eden;07/02/2025 13:50;LigaSegura;Enviado;1.258;0;20.160;0;0;0;Cliente 511;26;M;thiago_giov@
+7957936;World Convergence;07/02/2025 09:41;PIX;Enviado;1.915;0;13.140;0;657;0;Cliente 512;26;F;HannDeniek
+7956586;Release Special Booster 2.5;06/02/2025 22:52;LigaSegura Integrada;Enviado;2.397;0;16.010;0;0;0;Cliente 513;18;M;Magodaluz
+7956522;Release Special Booster 2.0;06/02/2025 22:43;PIX;Enviado;1.258;0;420;0;21;0;Cliente 514;19;M;APerfectCircle
+7955641;Sinister Order;06/02/2025 20:11;LigaSegura;Enviado;1.972;0;760;0;0;0;Cliente 515;25;M;atumalaca
+7953858;World Convergence;06/02/2025 16:16;LigaSegura Integrada;Enviado;2.241;0;5.400;0;0;0;Cliente 516;33;M;BahamutZERO
+7953364;Release Special Booster 2.0;06/02/2025 15:07;LigaSegura;Cancelado;1.258;0;15.290;0;0;0;Cliente 517;29;M;Fenryr000
+7953308;Sinister Order;06/02/2025 14:59;PIX;Cancelado;1.258;0;6.555;0;328;0;Cliente 518;18;M;mycon11
+7951378;Hackers' Slumber;06/02/2025 09:26;LigaSegura Integrada;Enviado;1.730;0;4.150;0;0;0;Cliente 519;18;F;Berlitz
+7951221;Cyber Eden;06/02/2025 08:49;LigaSegura;Enviado;1.258;0;15.310;0;0;0;Cliente 520;18;M;Nezuchan
+7950662;Release Special Booster 2.5;06/02/2025 01:00;LigaSegura;Enviado;2.116;0;1.270;0;0;0;Cliente 521;18;M;Locik
+7950130;Release Special Booster 2.5;05/02/2025 23:05;PIX;"Retirado no Balc&atilde;o"; -   ;0;9.160;0;458;0;Cliente 522;23;M;Clawx
+7950085;Sinister Order;05/02/2025 22:54;PIX;"Retirado no Balc&atilde;o"; -   ;0;15.240;0;762;0;Cliente 523;23;M;Toxyz
+7947388;World Convergence;05/02/2025 16:01;LigaSegura;Enviado;2.116;0;2.020;0;0;0;Cliente 524;21;M;Fubuki10Join
+7947368;Sinister Order;05/02/2025 15:59;PIX;Enviado; -   ;0;225;0;11;0;Cliente 525;25;M;SenHirano
+7947012;Sinister Order;05/02/2025 15:18;LigaSegura;Enviado;1.258;0;44.920;0;0;0;Cliente 526;24;F;Scavone
+7946952;Cyber Eden;05/02/2025 15:08;LigaSegura;Enviado;1.258;0;2.620;0;0;0;Cliente 527;27;M;Fearnando
+7946870;Cyber Eden;05/02/2025 15:02;LigaSegura Integrada;Enviado;1.730;0;7.850;0;0;0;Cliente 528;27;M;Vumito
+7946845;Cyber Eden;05/02/2025 14:58;PIX;Cancelado;3.441;0;65.045;0;3252;0;Cliente 529;28;M;Guillermelima
+7946525;Release Special Booster 2.5;05/02/2025 14:13;PIX;Enviado;2.241;0;16.420;0;821;0;Cliente 530;19;M;SenHirano
+7945167;Cyber Eden;05/02/2025 10:37;LigaSegura;Enviado;2.503;0;6.580;0;0;0;Cliente 531;20;M;Eduaardo
+7943710;World Convergence;04/02/2025 22:50;LigaSegura;Cancelado;1.258;0;4.500;0;0;0;Cliente 532;20;M;Shodokhan
+7941442;Cyber Eden;04/02/2025 16:44;LigaSegura;Enviado;1.730;0;12.040;0;0;0;Cliente 533;21;F;Barbatos
+7939494;World Convergence;04/02/2025 11:44;LigaSegura;Enviado;1.258;0;34.718;0;0;0;Cliente 534;22;M;thiago_giov@
+7923630;Sinister Order;01/02/2025 11:13;LigaSegura;Cancelado;2.241;0;15.420;0;0;0;Cliente 535;22;M;nicenepi
+7893191;Cyber Eden;26/01/2025 21:02;PIX;Enviado;1.730;5;3.138;110;157;0;Cliente 536;22;M;oketratrue
+7891575;Release Special Booster 2.5;26/01/2025 14:01;LigaSegura;Enviado;2.116;5;3.999;110;0;0;Cliente 537;23;M;Louisoff
+7872723;Cyber Eden;22/01/2025 20:47;LigaSegura;Enviado;1.730;5;4.817;110;0;0;Cliente 538;26;M;Iokato
+7867937;Sinister Order;21/01/2025 23:28;PIX;Enviado;1.730;5;11.389;110;569;0;Cliente 539;18;M;Helvets
+7866744;Sinister Order;21/01/2025 19:28;LigaSegura Integrada;Enviado;2.116;5;8.077;110;0;0;Cliente 540;26;F;Airtonroseno
+7862934;Versus Monsters;21/01/2025 06:28;PIX;Cancelado; -   ;5;3.200;110;16;0;Cliente 541;26;M;Shadow_J
+7857483;Versus Monsters;20/01/2025 00:25;LigaSegura Integrada;Enviado;1.258;5;35.000;110;0;0;Cliente 542;18;M;jack_akai@hotmail.com
+7847604;Versus Monsters;17/01/2025 21:08;PIX;"Retirado no Balc&atilde;o"; -   ;5;1.160;110;58;0;Cliente 543;18;M;Crimberg
+7842878;Versus Monsters;17/01/2025 09:36;LigaSegura Integrada;Enviado;1.258;5;13.399;110;0;0;Cliente 544;18;M;Agnaz
+7839780;Versus Monsters;16/01/2025 17:05;PIX;Enviado; -   ;5;4.998;110;25;0;Cliente 545;23;M;Eduardofp
+7839702;Sinister Order;16/01/2025 16:56;LigaSegura;Cancelado;1.258;5;35.000;110;0;0;Cliente 546;23;M;Shodokhan
+7838317;World Convergence;16/01/2025 13:32;LigaSegura Integrada;Enviado;3.309;5;4.560;110;0;0;Cliente 547;21;F;Leo-Farias
+7838069;Sinister Order;16/01/2025 12:47;PIX;Enviado;1.481;5;6.957;110;348;0;Cliente 548;25;M;k410
+7838053;Sinister Order;16/01/2025 12:43;PIX;"Retirado no Balc&atilde;o"; -   ;5;23.699;110;1185;0;Cliente 549;24;M;Huntterr00
+7838001;Cyber Eden;16/01/2025 12:33;Mercado Pago;Cancelado; -   ;5;24.199;110;0;0;Cliente 550;27;M;Huntterr00
+7837209;Versus Monsters;16/01/2025 09:16;LigaSegura Integrada;Cancelado;1.258;5;8.500;110;0;0;Cliente 551;27;M;JNomoto
+7834452;Versus Monsters;15/01/2025 17:54;PIX;"Retirado no Balc&atilde;o"; -   ;5;2.000;110;1;0;Cliente 552;28;M;Shadow_J
+7834116;Versus Monsters;15/01/2025 16:53;Mercado Pago;Enviado;2.503;5;59.996;110;0;0;Cliente 553;19;M;Eduardofp
+7834084;Versus Monsters;15/01/2025 16:47;PIX;Cancelado;2.116;5;13.156;110;658;0;Cliente 554;20;F;Whitestars
+7834012;Versus Monsters;15/01/2025 16:39;PIX;Enviado; -   ;5;1.160;110;58;0;Cliente 555;20;M;Laevatain
+7833766;Versus Monsters;15/01/2025 15:55;PIX;Enviado; -   ;5;3.998;110;2;0;Cliente 556;21;M;oketratrue
+7833409;Versus Monsters;15/01/2025 15:08;PIX;"Retirado no Balc&atilde;o"; -   ;5;13.036;110;652;0;Cliente 557;22;M;odoraciru
+7833243;Versus Monsters;15/01/2025 14:47;PIX;Enviado;1.481;5;6.400;110;32;0;Cliente 558;22;M;Laevatain
+7833241;Versus Monsters;15/01/2025 14:47;PIX;"Retirado no Balc&atilde;o"; -   ;5;6.200;110;31;0;Cliente 559;22;M;XCrossWAR
+7833192;Sinister Order;15/01/2025 14:38;PIX;"Retirado no Balc&atilde;o"; -   ;5;22.000;110;11;0;Cliente 560;23;M;odoraciru
+7827334;World Convergence;14/01/2025 14:37;LigaSegura Integrada;Enviado;1.730;5;4.997;110;0;0;Cliente 561;26;F;oketratrue
+7818319;Sinister Order;12/01/2025 17:43;PIX;Enviado;1.481;5;13.533;110;677;0;Cliente 562;18;M;Firnen
+7776095;Sinister Order;04/01/2025 17:17;PIX;"Retirado no Balc&atilde;o"; -   ;5;5.456;110;273;0;Cliente 563;26;M;Crimberg
+7774069;Cyber Eden;04/01/2025 12:38;PIX;Enviado;2.561;5;7.101;110;355;0;Cliente 564;26;M;TheMysticOne
+7773662;Versus Monsters;04/01/2025 11:27;LigaSegura Integrada;Cancelado;3.387;5;14.060;110;0;0;Cliente 565;18;M;Balazar666
+7770095;Versus Monsters;03/01/2025 16:39;LigaSegura Integrada;Enviado;1.285;5;7.098;110;0;0;Cliente 566;19;M;Charuteko
+7768949;Versus Monsters;03/01/2025 13:53;LigaSegura Integrada;Enviado; -   ;5;9.300;110;0;0;Cliente 567;25;M;luscverse
+7764876;Sinister Order;02/01/2025 16:37;PIX;Enviado; -   ;5;11.996;110;6;0;Cliente 568;33;F;Guillermelima
+7763841;World Convergence;02/01/2025 13:43;LigaSegura Integrada;Enviado;2.561;5;4.998;110;0;0;Cliente 569;29;M;luscverse
+7763619;Sinister Order;02/01/2025 12:55;PIX;Enviado;3.387;5;66.880;110;3344;0;Cliente 570;18;M;Guillermelima
+7763588;Sinister Order;02/01/2025 12:51;PIX;"Retirado no Balc&atilde;o"; -   ;5;3.100;110;155;0;Cliente 571;18;M;odoraciru
+7763530;Cyber Eden;02/01/2025 12:42;PIX;"Retirado no Balc&atilde;o"; -   ;5;60.000;110;30;0;Cliente 572;18;M;odoraciru
+7763523;Versus Monsters;02/01/2025 12:41;PIX;Enviado;1.958;5;15.516;110;776;0;Cliente 573;18;M;HannDeniek
