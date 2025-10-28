@@ -9,7 +9,7 @@ def formatar_moeda(valor):
     return f"R$ {valor:,.2f}".replace(",", "v").replace(".", ",").replace("v", ".")
 
 
-st.title('Univesp Data Analysis')
+st.title('Univesp - DRP14-Projeto Integrador em Computação IV-Turma 001')
 
 aba1, aba2, aba3, aba4, aba5 = st.tabs(['Dados Carregados', 'Análise de Vendas', 'Regressão Linear', 'Análise de Estoque', 'Insights: Ajustes do Estoque X Vendas com base na Regressão Linear'])
 
@@ -398,5 +398,6 @@ with aba5:
     # st.dataframe(dados_resultado.head()) 
 
     st.dataframe(dados_resultado)
+
 
     st.write("Dianta da análise dos dados com uso de regressão linear, pode-se observar que algumas categorias apresentam uma discrepância significativa entre as vendas previstas e o estoque atual. Isso pode indicar a necessidade de ajustes no planejamento de estoque para evitar falta ou excesso de produtos. Recomenda-se uma revisão detalhada das categorias com maiores diferenças para otimizar a gestão de inventário.")
